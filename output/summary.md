@@ -1,20 +1,24 @@
 # Daily Briefing
 
-*Generated: 2026-11-29 15:00 UTC*
+*Generated: 2026-11-29 23:40 UTC*
 
 Here is your executive briefing for November 29, 2026:
 
-1. **Market Overview**: The cryptocurrency market saw mixed movements, with Bitcoin and Ethereum declining about 0.9% in the past 24 hours. Solana's price increased by 1.98%, while Dogecoin's price rose by 2.23%. The macro market news was limited, but the Bank of Japan urged strict reserve requirements for stablecoins. 
+1. **Market Overview**: The cryptocurrency market is experiencing a decline, with Bitcoin and Ether down 0.9% and 0.9% respectively. The Solana tokenized Treasuries have reached $1.9 billion, and Russian bank VTB has launched Bitcoin trading for qualified investors. In the macro markets, there is a lack of significant news, but the jobs report and AWS Reinvent are expected to be pivotal in the coming week.
 
-2. **Tech & AI**: Notable tech developments include Google's Antigravity ACP issue, PocketBase moving off GitHub, and the release of Torqwave, an open-source audio editor. There were no significant AI developments reported in the past 24 hours.
+2. **Tech & AI**: DeepSeek has released an open-source math model, DeepSeekMath-V2, which can verify its own proofs. Sierra, a customer-service AI company, has raised $1.75 billion at a $30 billion valuation. XPeng has unveiled a unified AI platform for vehicles and robots, and Google is reportedly expanding its compute partnership with SpaceX.
 
-3. **Gaming & Entertainment**: Recent gaming news includes the announcement of Warframe's Tau expansion, Fortnite's addition of Doki Doki Literature Club characters, and the release date of The Eminence in Shadow game.
+3. **Gaming & Entertainment**: There is no significant gaming news today.
 
 4. **Key Insights**:
-* The cryptocurrency market remains volatile, with significant price movements in the past 24 hours.
-* Regulatory scrutiny of stablecoins is increasing, with the Bank of Japan calling for stricter reserve requirements.
-* The gaming industry continues to see new releases and updates, with several notable announcements in the past 24 hours.
-* Open-source projects, such as Torqwave and PocketBase, are gaining traction.
-* The tech industry is experiencing issues with custom agents and antigravity ACPs, highlighting the need for careful development and testing.
+* The cryptocurrency market is experiencing a decline, with major coins down over the past 24 hours.
+* Tokenized Treasuries on Solana have reached $1.9 billion, indicating growing interest in blockchain-based financial instruments.
+* AI companies are making significant advancements, with DeepSeek's open-source math model and Sierra's massive funding round.
+* Google's expanded partnership with SpaceX could have significant implications for the future of computing and AI.
 
-5. **Watch List**: Items to monitor in the coming days include the price movements of major cryptocurrencies, regulatory developments in the stablecoin market, and new releases in the gaming industry. Additionally, keep an eye on open-source projects and tech industry developments, such as Google's Antigravity ACP issue and PocketBase's move off GitHub.
+5. **Watch List**: 
+* Cryptocurrency market movements, particularly Bitcoin and Ether.
+* Developments in the Solana ecosystem, including tokenized Treasuries.
+* AI company announcements, such as new model releases and funding rounds.
+* The jobs report and AWS Reinvent, which could impact the macro markets.
+* Google's partnership with SpaceX and its potential implications for the future of computing and AI.
