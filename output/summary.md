@@ -1,25 +1,25 @@
 # Daily Briefing
 
-*Generated: 2026-12-04 07:29 UTC*
+*Generated: 2026-12-04 20:16 UTC*
 
 Here is a concise executive briefing based on the provided raw news and market data:
 
-1. **Market Overview**: The Dow Jones Industrial Average extended its winning streak, while tech stocks retreated due to concerns about AI and encryption threats. The US dollar reached a 21-month high, and cryptocurrency prices plummeted, with Bitcoin falling over 10% in 24 hours. The S&P 500 and Nasdaq Composite also experienced declines.
+1. **Market Overview**: The global stock market has weakened due to concerns about AI and encryption, with the Dow falling 0.20% and the S&P 500 rising 0.06%. The crypto market has also been affected, with Bitcoin plunging 10.9% amid quantum-computing concerns. The US jobs report is expected to be a key test for the Fed's rate path, with a 91% probability of a 25-basis-point rate increase.
 
-2. **Tech & AI**: Nvidia shares declined amid reports of Justice Department subpoenas and renewed concerns about AI-related cybersecurity risks. OpenAI is struggling to raise capital, and there are reports that the company is falling short of its fourth-quarter revenue target. Cloudflare announced plans to be fully post-quantum in 2027, and Tailscale introduced post-quantum key exchange in its latest update.
+2. **Tech & AI**: There have been significant developments in AI and tech, including concerns about AI and quantum threats to current cryptography, and the launch of a quantum-security initiative by Coinbase. Additionally, there have been reports of AI rediscovering a cryptographic attack that the NSA had known about since 2015, and the creation of a 3D first-person game written in assembly by an LLM.
 
-3. **Gaming & Entertainment**: There is no significant gaming news in the provided data.
+3. **Gaming & Entertainment**: There have been some notable gaming news, including the release of a vintage game called Icewind Dale, and the development of a new economic simulation game called Hafenbaron. However, these developments are not as significant as the news in the tech and AI sector.
 
 4. **Key Insights**:
-* The cryptocurrency market is experiencing a significant decline, with Bitcoin and Ethereum prices plummeting due to concerns about quantum security.
-* AI-related cybersecurity risks are becoming a major concern, with Nvidia and OpenAI facing challenges.
-* The US dollar is strengthening, reaching a 21-month high, which may impact global trade and investment.
-* Cybersecurity stocks are rallying amid expectations of increased spending due to AI and encryption threats.
-* Regulatory developments are advancing, with planned SEC work on tokenized-securities rules and a CFTC proposal concerning retail protections for prediction markets.
+* The global stock market is weakening due to concerns about AI and encryption.
+* The crypto market is being affected by quantum-computing concerns, with Bitcoin plunging 10.9% in 24 hours.
+* The US jobs report is expected to be a key test for the Fed's rate path, with a 91% probability of a 25-basis-point rate increase.
+* There are significant developments in AI and tech, including concerns about AI and quantum threats to current cryptography.
+* The richest 0.01% of Americans now hold their largest share of wealth in US history.
 
 5. **Watch List**: 
-* Cryptocurrency prices, particularly Bitcoin and Ethereum, as they continue to fluctuate due to quantum security concerns.
-* AI-related cybersecurity risks and their impact on the tech industry.
-* The US dollar's strength and its potential effects on global trade and investment.
-* Regulatory developments in the cryptocurrency and AI spaces.
-* Cybersecurity stocks, as they may continue to rally amid increased spending expectations.
+* The US jobs report and its impact on the Fed's rate path.
+* The development of quantum-resistant signature schemes for Bitcoin and other cryptocurrencies.
+* The launch of new tech and AI initiatives, such as Coinbase's quantum-security initiative.
+* The performance of the global stock market and the crypto market in the coming days.
+* The impact of AI and encryption concerns on the market and the development of new technologies to address these concerns.
