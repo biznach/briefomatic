@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06T05:44:47.894905+00:00",
-  "generated_at_human": "2026-12-06 05:44 UTC",
+  "generated_at": "2026-12-06T15:12:21.694274+00:00",
+  "generated_at_human": "2026-12-06 15:12 UTC",
   "raw_data": {
     "hackernews": {
       "source": "hackernews",
@@ -8,154 +8,154 @@
       "count": 25,
       "items": [
         {
-          "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
-          "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
-          "score": 81,
-          "comments": 17
+          "title": "Local models are good enough now",
+          "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+          "score": 121,
+          "comments": 57
+        },
+        {
+          "title": "How Hot Are Mitochondria?",
+          "url": "https://matthewleighton.substack.com/p/how-hot-are-mitochondria",
+          "score": 116,
+          "comments": 24
+        },
+        {
+          "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+          "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+          "score": 297,
+          "comments": 82
         },
         {
           "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
           "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-          "score": 1025,
-          "comments": 706
+          "score": 1172,
+          "comments": 782
+        },
+        {
+          "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+          "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+          "score": 319,
+          "comments": 102
+        },
+        {
+          "title": "Snakes can cartwheel, hilarious new slow-motion footage shows",
+          "url": "https://www.sciencefocus.com/news/snakes-cartwheel-footage",
+          "score": 275,
+          "comments": 54
+        },
+        {
+          "title": "Minisign 2 Is Here",
+          "url": "https://00f.net/2026/12/04/minisign2/",
+          "score": 138,
+          "comments": 15
+        },
+        {
+          "title": "Intel confirms Hyper-Threading flaw in several CPUs",
+          "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+          "score": 198,
+          "comments": 100
+        },
+        {
+          "title": "An Antikythera Field Trip",
+          "url": "https://analogue.press/p/an-antikythera-field-trip",
+          "score": 12,
+          "comments": 1
         },
         {
           "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
           "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
-          "score": 60,
-          "comments": 17
+          "score": 254,
+          "comments": 95
+        },
+        {
+          "title": "Evidence for the Tomb of Alexander the Great at Alexandria's Shallalat Gardens",
+          "url": "https://www.academia.edu/182065274/The_Sema_of_Alexandria_Archaeological_Architectural_and_Topographical_Evidence_for_the_Monumental_Mausoleum_at_the_Shallalat_Gardens",
+          "score": 92,
+          "comments": 7
+        },
+        {
+          "title": "LLM UI Smells and How to Avoid Them",
+          "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+          "score": 108,
+          "comments": 63
         },
         {
           "title": "The bitter lesson for agent memory",
           "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-          "score": 211,
-          "comments": 70
-        },
-        {
-          "title": "Open Music Theory",
-          "url": "https://viva.pressbooks.pub/openmusictheory/",
-          "score": 82,
-          "comments": 15
-        },
-        {
-          "title": "I gave Claude a $100 drone and some instructions",
-          "url": "https://oleksgorpynich.com/blog/claude-drone",
-          "score": 119,
-          "comments": 35
-        },
-        {
-          "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
-          "url": "https://github.com/ActionRetro/nugget-linux",
-          "score": 96,
-          "comments": 30
+          "score": 424,
+          "comments": 138
         },
         {
           "title": "OpenBridge, a modern standard for industrial UIs",
           "url": "https://www.openbridge.no",
-          "score": 249,
-          "comments": 47
-        },
-        {
-          "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
-          "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
-          "score": 42,
-          "comments": 2
-        },
-        {
-          "title": "Two-Photon Mesoscope",
-          "url": "https://github.com/benkrasnow/Two_photon_mesoscope",
-          "score": 17,
-          "comments": 1
-        },
-        {
-          "title": "Unlimited SVG Works: Projection of Visual Worlds into SVG-Anything",
-          "url": "https://github.com/baidu/Unlimited-SVG/",
-          "score": 34,
-          "comments": 0
-        },
-        {
-          "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
-          "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
-          "score": 590,
-          "comments": 295
+          "score": 388,
+          "comments": 93
         },
         {
           "title": "The need for at least a third mobile OS option",
           "url": "https://blog.ovalerio.net/archives/3359",
-          "score": 188,
-          "comments": 139
+          "score": 355,
+          "comments": 293
         },
         {
-          "title": "Does a worm have thoughts? A conversation with biologist Michael Levin",
-          "url": "https://new.life.com/stories-details/michael-levin-consciousness",
+          "title": "Variable-Length Integers in Go",
+          "url": "https://kmcd.dev/posts/variable-length-integers/",
+          "score": 5,
+          "comments": 1
+        },
+        {
+          "title": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
+          "url": "https://www.youtube.com/watch?v=-1AajkwngqM",
+          "score": 156,
+          "comments": 50
+        },
+        {
+          "title": "I gave Claude a $100 drone and some instructions",
+          "url": "https://oleksgorpynich.com/blog/claude-drone",
+          "score": 269,
+          "comments": 102
+        },
+        {
+          "title": "Handling dates and times in SQL queries with PostgreSQL",
+          "url": "https://www.mon-code.net/post/186/handling-dates-and-times-in-sql-queries-with-postgresql",
+          "score": 24,
+          "comments": 13
+        },
+        {
+          "title": "Open Music Theory",
+          "url": "https://viva.pressbooks.pub/openmusictheory/",
+          "score": 212,
+          "comments": 66
+        },
+        {
+          "title": "Dexterity assessment of hospital workers: prospective comparative study",
+          "url": "https://www.bmj.com/content/387/bmj-2024-081814",
           "score": 9,
           "comments": 1
         },
         {
+          "title": "The Busy Beaver Frontier (2020) [pdf]",
+          "url": "https://www.scottaaronson.com/papers/bb.pdf",
+          "score": 22,
+          "comments": 4
+        },
+        {
           "title": "Mistral Vibe: The coding agent for chonky codebases",
           "url": "https://mistral.ai/products/vibe/",
-          "score": 363,
-          "comments": 129
+          "score": 454,
+          "comments": 152
         },
         {
-          "title": "Owls in Towels",
-          "url": "https://owlsintowels.org/",
-          "score": 377,
-          "comments": 42
-        },
-        {
-          "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
-          "url": "https://dreamstation.systems/personal/dkimdebian.html",
-          "score": 197,
-          "comments": 32
-        },
-        {
-          "title": "Practical Quantum Safe Bitcoin",
-          "url": "https://github.com/EspressoSystems/PQSB",
-          "score": 20,
-          "comments": 14
-        },
-        {
-          "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
-          "url": "https://ghollbeck.github.io/claude-coke-blog/",
-          "score": 40,
-          "comments": 23
+          "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+          "url": "https://github.com/ActionRetro/nugget-linux",
+          "score": 171,
+          "comments": 45
         },
         {
           "title": "Yes, P-256 is probably cooked",
           "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
-          "score": 275,
-          "comments": 148
-        },
-        {
-          "title": "New York court bars Kalshi from offering sports bets to users under 21",
-          "url": "https://www.reuters.com/legal/government/new-york-ag-says-court-bars-kalshi-offering-sports-bets-user-under-21-2026-12-02/",
-          "score": 26,
-          "comments": 2
-        },
-        {
-          "title": "Investigating Phantom Memory in Kubernetes",
-          "url": "https://hatchet.run/blog/kubernetes-phantom-memory",
-          "score": 4,
-          "comments": 0
-        },
-        {
-          "title": "Science fiction for people who hate science fiction",
-          "url": "https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/",
-          "score": 98,
-          "comments": 159
-        },
-        {
-          "title": "Cryptography rumors are getting more specific",
-          "url": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
-          "score": 155,
-          "comments": 115
-        },
-        {
-          "title": "“I know better than you”: Evaluating silent instruction overrides",
-          "url": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
-          "score": 53,
-          "comments": 34
+          "score": 372,
+          "comments": 202
         }
       ]
     },
@@ -167,42 +167,42 @@
         {
           "name": "Bitcoin",
           "symbol": "BTC",
-          "price": 43984,
-          "change_24h": -1.35,
-          "change_7d": -25.74,
-          "market_cap": 884954798745
+          "price": 46073,
+          "change_24h": 8.06,
+          "change_7d": -23.0,
+          "market_cap": 926987924781
         },
         {
           "name": "Ethereum",
           "symbol": "ETH",
-          "price": 1387.89,
-          "change_24h": -1.15,
-          "change_7d": -15.33,
-          "market_cap": 169709946459
+          "price": 1428.48,
+          "change_24h": 9.69,
+          "change_7d": -13.86,
+          "market_cap": 174674053071
         },
         {
           "name": "Solana",
           "symbol": "SOL",
-          "price": 58.85,
-          "change_24h": 2.61,
-          "change_7d": -16.5,
-          "market_cap": 34904331360
+          "price": 61.21,
+          "change_24h": 11.46,
+          "change_7d": -14.79,
+          "market_cap": 36302618504
         },
         {
           "name": "Dogecoin",
           "symbol": "DOGE",
-          "price": 0.04543111,
-          "change_24h": -2.06,
-          "change_7d": -19.61,
-          "market_cap": 7134370945
+          "price": 0.04836792,
+          "change_24h": 12.56,
+          "change_7d": -15.97,
+          "market_cap": 7595560450
         },
         {
           "name": "Cardano",
           "symbol": "ADA",
-          "price": 0.12268,
-          "change_24h": 0.68,
-          "change_7d": -15.79,
-          "market_cap": 4612444033
+          "price": 0.127188,
+          "change_24h": 7.75,
+          "change_7d": -12.54,
+          "market_cap": 4781926334
         }
       ]
     },
@@ -212,29 +212,34 @@
       "count": 10,
       "items": [
         {
-          "name": "Starknet",
-          "symbol": "STRK",
-          "market_cap_rank": 98
-        },
-        {
           "name": "Bitcoin",
           "symbol": "BTC",
           "market_cap_rank": 1
         },
         {
+          "name": "Starknet",
+          "symbol": "STRK",
+          "market_cap_rank": 92
+        },
+        {
+          "name": "Pudgy Penguins",
+          "symbol": "PENGU",
+          "market_cap_rank": 136
+        },
+        {
           "name": "Quantus",
           "symbol": "QTC",
-          "market_cap_rank": 657
+          "market_cap_rank": 803
         },
         {
-          "name": "Hyperliquid",
-          "symbol": "HYPE",
-          "market_cap_rank": 10
+          "name": "Ethereum",
+          "symbol": "ETH",
+          "market_cap_rank": 2
         },
         {
-          "name": "Bittensor",
-          "symbol": "TAO",
-          "market_cap_rank": 41
+          "name": "Railgun",
+          "symbol": "RAIL",
+          "market_cap_rank": 353
         },
         {
           "name": "Solana",
@@ -242,24 +247,19 @@
           "market_cap_rank": 7
         },
         {
-          "name": "Quantum Resistant Ledger",
-          "symbol": "QRL",
-          "market_cap_rank": 187
-        },
-        {
           "name": "Algorand",
           "symbol": "ALGO",
-          "market_cap_rank": 59
+          "market_cap_rank": 56
         },
         {
-          "name": "Ethereum",
-          "symbol": "ETH",
-          "market_cap_rank": 3
+          "name": "Zcash",
+          "symbol": "ZEC",
+          "market_cap_rank": 11
         },
         {
-          "name": "NEAR Protocol",
-          "symbol": "NEAR",
-          "market_cap_rank": 22
+          "name": "Quantum Resistant Ledger",
+          "symbol": "QRL",
+          "market_cap_rank": 193
         }
       ]
     },
@@ -268,56 +268,44 @@
       "category": "macro_stocks",
       "query": "What are the most important macroeconomic and stock market news and developments from the past 24 hours? Include major index movements, Fed/central bank news, and significant company earnings or announcements.",
       "recency_filter": "day",
-      "count": 6,
+      "count": 4,
       "items": [
         {
-          "title": "Wall Street falls as AI stocks lead sell-off",
-          "summary": "U.S. stocks dropped sharply, with the S&P 500 down about 1.5%, the Nasdaq Composite down 2.37%, and the Dow Jones Industrial Average down 0.77%. Nvidia and other chipmakers led losses amid concerns over Nvidia’s delayed quarterly filing and a board-related probe.",
-          "source": "The World of AI",
-          "url": "https://theworldofai.org/ai-news/8ace1ead/"
+          "title": "U.S. stocks retreat as AI concerns intensify",
+          "summary": "U.S. equities ended lower, with technology shares leading the decline after reports that Nvidia delayed its quarterly filing renewed concerns about AI-sector valuations and revenue growth. The Nasdaq-100 fell 2.59% on Friday, while the S&P 500 and Dow Jones also declined.[1][3]",
+          "source": "Everhint / SKN Finance",
+          "url": "https://www.everhint.com/global-economy-news-december-05-2026-weekly-wrap-last-24-hours-pacific-time/"
         },
         {
-          "title": "U.S. payrolls unexpectedly decline",
-          "summary": "Nonfarm payrolls fell by 6,000 in November, far below expectations for a gain of roughly 90,000, while unemployment was reported at 4.0%. The weak report eased some bond-market concerns but raised questions about economic momentum.",
-          "source": "The World of AI",
-          "url": "https://theworldofai.org/ai-news/8ace1ead/"
+          "title": "Weak November jobs report complicates Fed outlook",
+          "summary": "The U.S. unexpectedly lost jobs in November, increasing concern about labor-market weakness, but investors still broadly expect the Federal Reserve to raise interest rates at its upcoming meeting. Markets are also pricing in additional increases during 2027.[1][5]",
+          "source": "Reuters via Fidelity",
+          "url": "https://www.fidelity.com/news/article/default/202612040501RTRSNEWSCOMBINED_KBN3X90YG-OUSBS_1"
         },
         {
-          "title": "Markets still price a Federal Reserve rate hike",
-          "summary": "Despite the weak employment report, markets continued to assign roughly a 95% probability to a 25-basis-point Federal Reserve rate increase at the upcoming meeting. Investors are also focused on the next inflation report and the Fed’s forward guidance.",
-          "source": "FinanceFeeds",
-          "url": "https://financefeeds.com/dow-jones-50760-saturday-week-ahead-fed-hike-after-payrolls-fall-6,000/"
+          "title": "Fed decision and inflation data dominate next week’s agenda",
+          "summary": "The Federal Reserve is scheduled to announce its policy decision on December 9, with futures pointing to a quarter-point rate hike. November consumer-price data due Thursday will provide an important test of the central bank’s inflation outlook.[3][10]",
+          "source": "SKN Finance",
+          "url": "https://skn-finance.com/skn-fed-decision-broadcom-earnings-and-anthropics-index-debut-what-investors-should-watch-december-7-11/"
         },
         {
-          "title": "Nvidia filing delay intensifies AI-sector concerns",
-          "summary": "Nvidia shares reportedly fell 7.8% after a delayed quarterly filing, adding to investor concerns about governance and the sustainability of the AI trade. The sell-off spread to other major technology and semiconductor stocks.",
-          "source": "Everhint",
-          "url": "https://www.everhint.com/stock-market-news-december-04-2026-friday-evening-last-12-hours-pacific-time/"
-        },
-        {
-          "title": "Broadcom earnings become a key market catalyst",
-          "summary": "Broadcom is scheduled to report quarterly results after the market close on December 9, making its outlook for AI infrastructure demand a major test for semiconductor valuations. Adobe is also listed among the notable upcoming technology earnings releases.",
-          "source": "OppHub America Markets",
-          "url": "https://www.opphubamerica.com/explore/fed-rate-decision-and-cpi-print-headline-december-7-11-week"
-        },
-        {
-          "title": "Australian growth slows",
-          "summary": "Australia’s third-quarter GDP increased 0.3%, below the 0.5% expectation, bringing annual growth to 1.9%. The weaker data added to signs of slowing momentum in the global economy.",
-          "source": "BusinessDesk",
-          "url": "https://www.businessdesk.co.nz/markets/making-waves-global-equities-rebound-us-bond-yields-climb-and-australian-growth-slows/XEBYAQCXF5BSFP4NCIJULHPOZU/"
+          "title": "Broadcom and Adobe earnings ahead",
+          "summary": "Broadcom and Adobe are scheduled to report quarterly results next week, with investors focused on whether artificial-intelligence spending and adoption are translating into stronger revenue and guidance.[3]",
+          "source": "SKN Finance",
+          "url": "https://skn-finance.com/skn-fed-decision-broadcom-earnings-and-anthropics-index-debut-what-investors-should-watch-december-7-11/"
         }
       ],
       "citations": [
-        "https://www.everhint.com/stock-market-news-december-04-2026-friday-evening-last-12-hours-pacific-time/",
         "https://www.everhint.com/global-economy-news-december-05-2026-weekly-wrap-last-24-hours-pacific-time/",
         "https://www.opphubamerica.com/explore/macro-pressures-sp-500-bond-yields-labor-updates",
-        "https://financefeeds.com/dow-jones-50760-saturday-week-ahead-fed-hike-after-payrolls-fall-bull-51257-bear-50183/",
-        "https://paxtonsource.com/article/wall-streets-ai-bet-collides-with-the-fed-inflation-data-and-broadcom-earnings-koe57",
-        "https://www.arkansasonline.com/news/2026/dec/05/ai-stocks-fall-wiping-out-wall-street-gains/",
-        "https://theworldofai.org/ai-news/8ace1ead/",
-        "https://www.businessdesk.co.nz/markets/making-waves-in-markets-global-equities-rebound-us-bond-yields-climb-and-australian-growth-slows/XEBYAQCXF5BSFP4NCIJULHPOZU/",
-        "https://www.opphubamerica.com/explore/fed-rate-decision-and-cpi-print-headline-december-7-11-week",
-        "https://blog.e8markets.com/article/why-us-stocks-sold-off-as-jobs-data-and-ai-fears-collided"
+        "https://skn-finance.com/skn-fed-decision-broadcom-earnings-and-anthropics-index-debut-what-investors-should-watch-december-7-11/",
+        "https://economictimes.indiatimes.com/markets/stocks/news/what-changed-your-markets-while-you-were-sleeping/printarticle/63089604.cms",
+        "https://www.fidelity.com/news/article/default/202612040501RTRSNEWSCOMBINED_KBN3X90YG-OUSBS_1",
+        "http://www.australmeridian.com/news/2026/12/06/making-waves-in-markets-global-equities-rebound-stalls-us-payrolls-disappoint-fa481f/",
+        "https://link.cnbc.com/public/36426263",
+        "https://economictimes.indiatimes.com/markets/stocks/news/wall-st-stocks-end-higher-with-major-corporate-earnings-in-view/printarticle/109516187.cms",
+        "https://kh.co.id/strapi-uploads/Wealth_Daily_20260911_cd9a233e11.pdf",
+        "https://www.morningstar.com/news/marketwatch/202612066/stocks-face-two-big-headaches-fresh-ai-doubts-and-the-feds-next-decision-on-interest-rates"
       ]
     },
     "crypto_news": {
@@ -328,70 +316,70 @@
       "count": 9,
       "items": [
         {
-          "title": "Bitcoin rebounds after sharp sell-off",
-          "summary": "Bitcoin fell near $41,400 before recovering to about $44,600, while reports also showed substantial volatility and roughly $2.55 billion in crypto liquidations over 24 hours.[5][7]",
+          "title": "Bitcoin rebounds after sharp sell-off tied to quantum-security fears",
+          "summary": "Bitcoin fell near $41,400 before recovering to about $44,600 as OpenAI and Anthropic said the cryptographic weaknesses discussed publicly do not represent an immediate threat. The move contributed to substantial crypto liquidations across the market.",
           "source": "The Crypto Basic",
           "url": "https://thecryptobasic.com/2026/12/05/tcb-daily-edition-what-happened-in-crypto-on-december-5-2026/"
         },
         {
-          "title": "Ether and altcoins show extreme volatility",
-          "summary": "Ether briefly rose 5.69% in one hour to about $1,659, while Zcash dropped more than 18%. Starknet and CKB were among the strongest movers, with reported 24-hour gains exceeding 90% in some market snapshots.[1][3][4]",
-          "source": "New Web Media",
-          "url": "https://newweb.media/en/crypto"
+          "title": "Crypto market liquidations exceed $2.5 billion",
+          "summary": "About $2.552 billion in leveraged positions were liquidated over the past 24 hours, including roughly $2.178 billion in long positions, amid a broad market decline and heightened volatility.",
+          "source": "AiCoin via BBX",
+          "url": "https://bbx.com/es/news-detail/3229273"
         },
         {
-          "title": "OCC conditionally approves Kraken parent’s federal trust company",
-          "summary": "The U.S. Office of the Comptroller of the Currency reportedly granted conditional approval for Payward, Kraken’s parent company, to establish a federally chartered trust company.[1]",
-          "source": "New Web Media",
-          "url": "https://newweb.media/en/crypto"
+          "title": "CKB and STRK surge more than 90%",
+          "summary": "Nervos Network’s CKB rose about 92.3% and Starknet’s STRK about 90% in 24 hours, with both tokens recording sharp volume increases despite weakness in larger cryptocurrencies.",
+          "source": "AiCoin via BBX",
+          "url": "https://bbx.com/es/news-detail/3229273"
         },
         {
-          "title": "CFTC prediction-market review framework approved",
-          "summary": "The Commodity Futures Trading Commission approved a public-interest review framework for prediction markets, a regulatory development with implications for crypto-linked event-contract platforms.[8]",
-          "source": "Cointelegraph",
-          "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?referrer=www.coinrithm.com/es/criptomonedas/bitcoin"
-        },
-        {
-          "title": "Iran restricts withdrawals at eight crypto exchanges",
-          "summary": "Iran reportedly restricted bank withdrawals connected to eight cryptocurrency exchanges as the rial weakened past 3 million per U.S. dollar.[2]",
+          "title": "StarkWare proposes quantum-resistant treasury strategy",
+          "summary": "StarkWare announced a proposal involving a quantum-resistant Layer 1 treasury, helping drive a sharp rally in STRK as investors focused on post-quantum cryptography.",
           "source": "Gate News",
-          "url": "https://www.gate.com/news/flash/63568"
+          "url": "https://www.gate.com/news/26032343"
         },
         {
-          "title": "FinCEN delays MEXC transfer restrictions",
-          "summary": "FinCEN reportedly postponed the effective date of financial restrictions involving MEXC Global by 30 days, moving it from December 10, 2026, to January 9, 2027.[2]",
-          "source": "Gate News",
-          "url": "https://www.gate.com/news/flash/63568"
+          "title": "FinCEN delays proposed transfer restrictions involving MEXC",
+          "summary": "FinCEN reportedly delayed a U.S. transfer ban targeting crypto exchange MEXC amid money-laundering concerns, extending uncertainty around potential enforcement action.",
+          "source": "Kointage News",
+          "url": "https://www.kointage.com/kointage-news"
         },
         {
-          "title": "Binance launches post-quantum security upgrade",
-          "summary": "Binance announced a post-quantum security initiative involving migration of cold-wallet holdings to previously unused blockchain addresses and a reported $10 million allocation.[3]",
-          "source": "Gate News",
-          "url": "https://www.gate.com/news/flash/54091"
+          "title": "Iran restricts bank withdrawals at eight crypto exchanges",
+          "summary": "Iran imposed restrictions on bank withdrawals connected to eight cryptocurrency exchanges as the national currency weakened against the U.S. dollar, adding pressure to the country’s crypto market.",
+          "source": "Kointage News",
+          "url": "https://www.kointage.com/kointage-news"
         },
         {
-          "title": "Ethereum prepares second quantum-resistant devnet",
-          "summary": "Ethereum developers reportedly targeted December 8 for a second quantum-resistant development network with 65,536 validators, reflecting broader industry preparations for post-quantum cryptography.[1]",
-          "source": "New Web Media",
-          "url": "https://newweb.media/en/crypto"
+          "title": "Dormant early Bitcoin wallets move approximately 10,800 BTC",
+          "summary": "Around 216 dormant Bitcoin miner wallets reportedly became active, transferring holdings totaling approximately 10,800 BTC, valued at roughly $471 million.",
+          "source": "MGBX",
+          "url": "https://www.mgbx.io/cms/en/news"
         },
         {
-          "title": "Pump.fun introduces Block0 token-creation fee",
-          "summary": "Solana-based token-launch platform Pump.fun reportedly introduced Block0, initially applying a 1% fee to token-creation trades.[3]",
-          "source": "Gate News",
-          "url": "https://www.gate.com/news/flash/54091"
+          "title": "Ethereum developers drop anti-censorship feature from planned upgrade",
+          "summary": "Ethereum developers removed a major anti-censorship feature from the planned Hegotá upgrade while prioritizing work related to quantum-resistant signatures.",
+          "source": "MGBX",
+          "url": "https://www.mgbx.io/cms/en/news"
+        },
+        {
+          "title": "Chainlink Labs submits regulatory recommendations to CFTC",
+          "summary": "Chainlink Labs reportedly submitted four recommendations to the U.S. Commodity Futures Trading Commission concerning cryptocurrency regulation and market structure.",
+          "source": "AiCoin via BBX",
+          "url": "https://bbx.com/es/news-detail/3229273"
         }
       ],
       "citations": [
-        "https://newweb.media/en/crypto",
-        "https://www.gate.com/news/flash/63568",
-        "https://www.gate.com/news/flash/54091",
-        "https://bbx.com/es/news-detail/3229241",
         "https://thecryptobasic.com/2026/12/05/tcb-daily-edition-what-happened-in-crypto-on-december-5-2026/",
-        "https://www.gate.com/news/flash/64228",
-        "https://bbx.com/es/news-detail/3229273",
-        "https://cointelegraph.com/news/what-happened-in-crypto-today?referrer=www.coinrithm.com/es/criptomonedas/bitcoin",
+        "https://www.gate.com/news/detail/wlfi-tops-crypto-search-rankings-after-50-price-crash-26111828",
+        "https://www.kointage.com/kointage-news",
         "https://www.gate.com/news/26032343",
+        "https://www.mgbx.io/cms/en/news",
+        "https://www.mgbx.io/cms/en/news/ai-daily-report?page=1",
+        "https://www.pickaxe.io/resources/news/quantum-resistant-crypto-tokens-surge-amid-market-dip",
+        "https://bbx.com/es/news-detail/3229273",
+        "https://bbx.com/es/news-detail/3229241",
         "https://bbx.com/es/news-detail/3229253"
       ]
     },
@@ -400,50 +388,19 @@
       "category": "ai",
       "query": "What are the most important artificial intelligence and machine learning news and developments from the past 24 hours? Include new model releases, company announcements, research breakthroughs, and industry trends.",
       "recency_filter": "day",
-      "count": 5,
-      "items": [
-        {
-          "title": "MiniMax releases M4 open model",
-          "summary": "Chinese AI company MiniMax released M4, a multimodal mixture-of-experts model for text and images. It reportedly matches Kimi K3.1 Pro on a benchmark while costing less than half as much per task and running on Huawei Ascend chips.[1]",
-          "source": "The Decoder",
-          "url": "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/"
-        },
-        {
-          "title": "Alibaba releases Qwen4-35B-A3B open-weight model",
-          "summary": "Alibaba’s Qwen team released Qwen4-35B-A3B, an Apache 2.0 open-weight mixture-of-experts model with about 3 billion active parameters and a reported 1-million-token context window. The release highlights the trend toward smaller, efficient models with long-context and multimodal capabilities.[2]",
-          "source": "Surfaced",
-          "url": "https://surfaced.com.tr/pool?focus=tech&status=all&window=72h&sort=score&dir=desc&tag=ai"
-        },
-        {
-          "title": "RADAR AI detects kidney cancers in screening trial",
-          "summary": "A Cambridge-led deep-learning system called RADAR identified all 13 confirmed kidney cancers among 3,999 participants in a UK screening trial, with reported specificity of 93.4%. The findings were published in Nature Health.[3]",
-          "source": "AI Weekly",
-          "url": "https://aiweekly.co/ai-news-today/edition/2026-12-05"
-        },
-        {
-          "title": "OpenAI model reportedly solves longstanding circuit problem",
-          "summary": "An unreleased OpenAI model reportedly produced a matrix-multiplication paper containing a solution to a 1970s open problem involving superlinear Boolean-circuit lower bounds. The claim concerns AI-assisted progress in theoretical computer science.[3]",
-          "source": "AI Weekly",
-          "url": "https://aiweekly.co/ai-news-today/edition/2026-12-05"
-        },
-        {
-          "title": "eBay to ban AI chatbot toys for children",
-          "summary": "eBay said it will prohibit global sales of children’s toys connected to AI chatbots after testing found some products generating inappropriate or violent responses. The move adds to growing scrutiny of consumer AI products aimed at children.[3]",
-          "source": "AI Weekly",
-          "url": "https://aiweekly.co/ai-news-today/edition/2026-12-05"
-        }
-      ],
+      "count": 0,
+      "items": [],
       "citations": [
-        "https://aiweekly.co/ai-news-today/edition/2026-12-05",
-        "https://news.assaynotes.com/en/daily/2026-12-06",
+        "https://www.ai-digest-1.com/news/itogi-za-sutki-27359",
+        "https://aiinews.tech/en/frontier-models/openai-and-anthropic-found-mathematical-weaknesses-in-internet-security-952b8226",
         "https://surfaced.com.tr/pool?focus=tech&status=all&window=72h&sort=score&dir=desc&tag=ai&per=100&page=4",
         "https://patmcguinness.substack.com/p/ai-week-in-review-261205",
+        "https://mindandmachineweekly.substack.com/p/mind-and-machine-weekly-6-december",
         "https://surfaced.com.tr/pool?focus=tech&status=all&window=72h&sort=score&dir=desc&category=AI&tag=ai+models+platforms",
-        "https://www.bioplayground.com/en/ai-news/bb94dab3-47aa-4177-89bc-19c2e15b3e00",
-        "https://campusxblogs.substack.com/p/top-ai-news-of-the-week-40-november",
-        "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/",
-        "https://que.com/qwen4-puts-a-million-token-brain-on-your-laptop-machine-learnings-big-week-went-small/",
-        "https://www.eyssen.ai/blog/latest-ai-news-35/latest-ai-news-december-4-2026-609"
+        "https://www.aihotradar.com/en/hot",
+        "https://agenticfeeder.com/archive/2026-12-06/",
+        "https://www.howtogeek.com/google-changes-ai-training-amazon-ergo-launch-home-assistant-new-features-and-more-news-roundup/",
+        "https://campusxblogs.substack.com/p/top-ai-news-of-the-week-40-november"
       ]
     },
     "gaming": {
@@ -451,19 +408,80 @@
       "category": "gaming",
       "query": "What are the most notable video game and gaming industry news from the past 24 hours? Include game releases, announcements, esports, and industry developments.",
       "recency_filter": "day",
-      "count": 0,
-      "items": [],
+      "count": 10,
+      "items": [
+        {
+          "title": "Fortnite Infinite launches with new battle-royale format",
+          "summary": "Epic Games launched Fortnite Infinite, introducing a format in which Battle Royale winners continue directly into new live matches. The update also brings a new map and major progression changes.",
+          "source": "GameManx",
+          "url": "https://gamemanx.com/wire/my/"
+        },
+        {
+          "title": "Fortnite reportedly draws 19 million players for Drake concert",
+          "summary": "Fortnite reportedly set a new virtual-event attendance record when 19 million concurrent players joined an in-game Drake concert.",
+          "source": "xSypher",
+          "url": "https://xsypher.com/signals/fortnite-infinite-announced-with-new-map-and-patch-details"
+        },
+        {
+          "title": "Dispatch Season 2 confirmed",
+          "summary": "AdHoc Studio confirmed a second season of the superhero workplace adventure Dispatch, with Aaron Paul returning and the first season’s choices carrying over.",
+          "source": "WordUp News",
+          "url": "https://wordupnews.com/gaming/larian-says-divinity-s-player-choice-makes/"
+        },
+        {
+          "title": "Resident Evil Veronica remake reportedly set for Game Awards reveal",
+          "summary": "A Resident Evil Veronica remake is reportedly scheduled to appear at The Game Awards on December 10, with its release window allegedly leaked ahead of the event.",
+          "source": "VGTimes",
+          "url": "https://vgtimes.com/gaming-news/176937-resident-evil-veronica-remake-set-for-the-game-awards-2026-reveal.html"
+        },
+        {
+          "title": "Nightdive announces Alien Trilogy remaster",
+          "summary": "Nightdive Studios announced Alien Trilogy: Definitive Edition, a remaster planned for release in 2027.",
+          "source": "GameManx",
+          "url": "https://gamemanx.com/wire/pc/"
+        },
+        {
+          "title": "Power Rangers: Battle for the Grid services ending",
+          "summary": "Power Rangers: Battle for the Grid has been delisted, and its online services are scheduled to end on December 31.",
+          "source": "GameManx",
+          "url": "https://gamemanx.com/wire/my/"
+        },
+        {
+          "title": "Overwatch reveals new Damage hero",
+          "summary": "Overwatch revealed Hudson, an Omnic detective and new Damage hero, who is scheduled to arrive with Season 6 on December 8.",
+          "source": "GameManx",
+          "url": "https://gamemanx.com/wire/pc/"
+        },
+        {
+          "title": "Invincible VS adds Agent Spider DLC fighter",
+          "summary": "Invincible VS will add Agent Spider as its fourth downloadable fighter when Season 3 launches on December 8.",
+          "source": "GameManx",
+          "url": "https://gamemanx.com/wire/pc/"
+        },
+        {
+          "title": "Larian details its next Divinity game",
+          "summary": "Larian Studios shared new details about its upcoming Divinity title, emphasizing extensive player choice, changing worlds, elemental combat, and consequences.",
+          "source": "Larian Studios coverage",
+          "url": "https://wordupnews.com/gaming/larian-says-divinity-s-player-choice-makes/"
+        },
+        {
+          "title": "Yager reportedly files for bankruptcy",
+          "summary": "Yager, the German studio known for Spec Ops: The Line and The Cycle, reportedly filed for bankruptcy after 26 years in operation.",
+          "source": "WordUp News",
+          "url": "https://wordupnews.com/gaming/larian-says-divinity-s-player-choice-makes/"
+        }
+      ],
       "citations": [
-        "https://gamemanx.com/wire/xbox/",
         "https://gamemanx.com/wire/my/",
-        "https://gamemanx.com/wire/videos/",
+        "https://prox.com.br/what-s-new-across-pse-ios-cs-jayson-tatum-on-twitter",
+        "https://xsypher.com/signals/fortnite-infinite-announced-with-new-map-and-patch-details",
+        "https://gamemanx.com/wire/pc/",
+        "https://wordupnews.com/gaming/larian-says-divinity-s-player-choice-makes/",
+        "https://vgtimes.com/gaming-news/176937-resident-evil-veronica-remake-set-for-the-game-awards-2026-reveal.html",
+        "https://poxgateselect.com/news/gamestop-s-vault-sale-of-game-informer-memorabilia-provokes-criticism-across-gam-0129d8",
         "https://vgnw.net/news/?writer=atabeyi",
-        "https://www.gameunc.com/video-games/industry-notebook-ebay-pulls-the-game-informer-vault-auction/",
-        "https://pixelherald.com/company/king-art/",
-        "https://esportme.com/",
-        "https://egw.news/gaming/news/38958/multiple-star-wars-games-will-be-unveiled-at-the-g-98AmvJn56",
-        "https://news.laodong.vn/lao-dong-cuoi-tuan/xoa-nhoa-ranh-gioi-giua-dien-anh-va-tro-choi-1810672.ldo",
-        "https://wordupnews.com/gaming/larian-says-divinity-s-player-choice-makes/"
+        "https://thechairshot.com/2026/12/bandwagon-nerds-news-report-12-6-2026-vought-rising-fortnite-infinite-dispatch-returns/",
+        "https://ground.news/article/gamehers-summit-2026-opens-opportunities-for-women-in-the-gaming-industry"
       ]
     },
     "tech_news": {
@@ -474,16 +492,16 @@
       "count": 0,
       "items": [],
       "citations": [
-        "https://salhi.com/2026/12/05/rankers-brainup-daily-tech-news-saturday-december-5%E1%B5%97%CA%B0/",
-        "https://www.pcmag.com/news?a=228757,226199,227620,218424&pt=0&sid=1565",
-        "https://news.anthony-netto.de/news/53hqbves24qulifbpzgis6",
-        "https://bearswire.usatoday.com/story/money/tech/2026/12/05/5-takeaways-tsmc-groundbreaking-trump/93093352007/",
-        "https://www.khanlist.com/story/google-changes-ai-training-amazon-ergo-launch-home-f4adee3b",
-        "https://www.bilibili.com/video/BV1HskYzWEUP/",
-        "https://enterpriseai.economictimes.indiatimes.com/newsletter?for_date=2026-12-06&activity_id=304",
+        "https://updatefoxnews.com/category/science-tech",
+        "https://agenticfeeder.com/archive/2026-12-06/headlines/",
+        "https://www.rswebsols.com/news/amazons-ergo-americas-potential-response-to-chinas-open-weight-ai-models/",
+        "https://chargezen.com/blog/page/3",
+        "https://surfaced.com.tr/pool?focus=tech&status=all&window=72h&sort=score&dir=desc&category=Business&tag=dev&per=100",
+        "https://www.dawn.com/trends/technology-firms-startups/1",
+        "https://www.globenewswire.com/news/technology-telecom?utm_s?utm_s=",
+        "https://news.futunn.com/en/post/1006605241/major-tech-companies-are-racing-to-establish-fde-systems-how",
         "https://www.audible.com/podcast/Tech-News-Today-2-Min-News-The-Daily-News-Now/episodes/B0H3283KZB",
-        "https://news.anthony-netto.de/news/urtjxb4rhpfudqnhyzipp1",
-        "https://technologymagazine.com/news/fujitsu-google-cloud-aws-and-hclsoftware-top-tech-news"
+        "https://podcasts.apple.com/it/podcast/podcast/id1896845816/episodes?l=en"
       ]
     }
   }
