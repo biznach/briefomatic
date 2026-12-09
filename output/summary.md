@@ -1,23 +1,24 @@
 # Daily Briefing
 
-*Generated: 2026-12-09 03:11 UTC*
+*Generated: 2026-12-09 19:55 UTC*
 
-1. **Market Overview**: The Dow gained 0.6%, the S&P 500 rose 0.5%, and the Nasdaq Composite advanced 0.8% as investors awaited the Federal Reserve’s policy announcement. Bitcoin traded between $45,501 and $48,750, ending near $47,654, while Solana declined 4.3%. The Fear & Greed Index fell to 6, indicating weakened market sentiment.
+Here is your executive briefing for December 9, 2026:
 
-2. **Tech & AI**: Google announced the Nano Banana 3 model, and there's a growing discussion on restricting LLM usage for cryptography research. The Ethereum Foundation is prioritizing post-quantum security, and the SEC is proposing a custody framework for broker-dealers to hold digital assets. Copilot Fusion was also announced, offering coding assistance at a lower cost.
+1. **Market Overview**: The US stock market is steady ahead of the Federal Reserve's policy decision, with the S&P 500 rising 0.47% to 7,255.63. The Dow and Nasdaq also advanced, driven by technology shares. Bitcoin and major cryptocurrencies have rebounded, with Bitcoin rising over 4% in 24 hours to trade above $49,000. Ethereum, Solana, and Dogecoin also saw significant gains.
 
-3. **Gaming & Entertainment**: Frank Miller, the creator of Batman: The Dark Knight Returns and Sin City, has passed away. The War Thunder Forum Closure was announced, and there's a new project called Agora, a 2.5D/3D civ-style game.
+2. **Tech & AI**: Notable developments include the release of Theta, a foundation model trained on neural network weights directly, and Anneal, a formal verification tool for Rust programs. Additionally, Google has introduced Nano Banana 3, and there are concerns about the potential for quantum attacks on ECC within the block times of most cryptocurrencies.
+
+3. **Gaming & Entertainment**: There is limited notable news in this sector today, although Solitaire on Windows 11 is now showing ads, with an option to remove them for $19.99 a year.
 
 4. **Key Insights**:
-* The Federal Reserve is expected to announce a 25-basis-point rate increase, which may impact markets.
-* The Ethereum Foundation's focus on post-quantum security could lead to significant upgrades in cryptographic infrastructure.
-* Regulatory developments, such as the SEC's proposed custody framework, may increase mainstream adoption of digital assets.
-* The recent AI-related sell-off in tech stocks may continue, with Nvidia and Tesla being closely watched.
-* GameStop's exit from its Bitcoin position at a loss may indicate a shift in the company's investment strategy.
+* The Federal Reserve is expected to raise interest rates by 25 basis points, which may impact market expectations for 2027.
+* Cryptocurrency prices have rebounded, with Bitcoin and major altcoins seeing significant gains.
+* There are growing concerns about the security of cryptographic systems, including the potential for quantum attacks and the need for new, quantum-resistant locks.
+* Tech companies such as Broadcom and Adobe are scheduled to report earnings, which may impact technology valuations.
 
 5. **Watch List**: 
-* Federal Reserve policy announcement and Chair Kevin Warsh's press conference
-* Earnings reports from Broadcom and Adobe
-* Developments in post-quantum security and regulatory frameworks for digital assets
-* Bitcoin and Solana price movements
-* Nvidia and Tesla stock performance
+* Federal Reserve policy decision and updated economic projections
+* Cryptocurrency price movements and regulatory developments
+* Earnings reports from tech companies such as Broadcom and Adobe
+* Developments in quantum computing and cryptographic security
+* Potential impact of interest rate changes on market expectations and valuations
