@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-09T19:55:43.436966+00:00",
-  "generated_at_human": "2026-12-09 19:55 UTC",
+  "generated_at": "2026-12-10T12:55:01.327144+00:00",
+  "generated_at_human": "2026-12-10 12:55 UTC",
   "raw_data": {
     "hackernews": {
       "source": "hackernews",
@@ -8,154 +8,154 @@
       "count": 25,
       "items": [
         {
+          "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+          "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+          "score": 193,
+          "comments": 21
+        },
+        {
+          "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
+          "url": "https://maccus.fr/en/theta-danish-social-network/",
+          "score": 222,
+          "comments": 101
+        },
+        {
+          "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+          "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+          "score": 400,
+          "comments": 253
+        },
+        {
+          "title": "Apple tests locking iPhone apps over missed device payments",
+          "url": "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/",
+          "score": 79,
+          "comments": 58
+        },
+        {
+          "title": "Run iOS 27 as an App on Android",
+          "url": "https://github.com/tiann/iDroid",
+          "score": 350,
+          "comments": 125
+        },
+        {
           "title": "The internet needs new locks. Don't let NSA pick them",
           "url": "https://soghoian.net/blog/internet-needs-new-locks/",
-          "score": 184,
-          "comments": 40
+          "score": 1163,
+          "comments": 450
+        },
+        {
+          "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
+          "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
+          "score": 74,
+          "comments": 23
+        },
+        {
+          "title": "Vevo Is Ending Operations, but the Music Videos Will Remain",
+          "url": "https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/",
+          "score": 125,
+          "comments": 60
+        },
+        {
+          "title": "Why Postgres synchronous replication doesn't have to cost 3x",
+          "url": "https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x",
+          "score": 32,
+          "comments": 7
+        },
+        {
+          "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+          "url": "https://github.com/facebookresearch/universal-brain",
+          "score": 265,
+          "comments": 153
+        },
+        {
+          "title": "Surviving the RAMpocalypse: swap, zram and zswap on Linux",
+          "url": "https://blog.bosscher.ch/posts/linux_memory_hierarchy/",
+          "score": 212,
+          "comments": 75
+        },
+        {
+          "title": "Stolen ebike recovery, the FLIT way",
+          "url": "https://flit.bike/stolen-ebike-recovery-the-flit-way/",
+          "score": 70,
+          "comments": 41
+        },
+        {
+          "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
+          "url": "https://www.fortiguard.com/psirt/FG-IR-26-290",
+          "score": 193,
+          "comments": 44
+        },
+        {
+          "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
+          "url": "https://olo-desktop.com/",
+          "score": 484,
+          "comments": 232
+        },
+        {
+          "title": "Toaster – Turns whatever’s playing into live Strudel code",
+          "url": "https://toaster.locust.lol",
+          "score": 119,
+          "comments": 18
+        },
+        {
+          "title": "A better description of LSM trees",
+          "url": "https://www.scattered-thoughts.net/writing/a-better-description-of-lsm-trees/",
+          "score": 45,
+          "comments": 2
+        },
+        {
+          "title": "Simplefold2: Efficient Biomolecular Co-Folding with Transformers",
+          "url": "https://github.com/apple-aiml-research/ml-simplefold",
+          "score": 48,
+          "comments": 0
+        },
+        {
+          "title": "Learning differential equations from noisy time series on CPU in O(1) memory",
+          "url": "https://causisresearch.com/notes/odes-in-constant-memory/",
+          "score": 36,
+          "comments": 2
+        },
+        {
+          "title": ".NET Framework flaw lets unauthenticated attackers run code",
+          "url": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce",
+          "score": 269,
+          "comments": 106
         },
         {
           "title": "Theta – A foundation model trained on neural network weights directly",
           "url": "https://weightspacelabs.ai/theta/",
-          "score": 372,
-          "comments": 135
+          "score": 567,
+          "comments": 185
         },
         {
-          "title": "HashiCorp has identified unauthorized access to HCP Terraform",
-          "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
-          "score": 152,
-          "comments": 39
+          "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+          "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+          "score": 192,
+          "comments": 77
         },
         {
-          "title": "Proofs for Free",
-          "url": "https://elm-lang.org/news/proofs-for-free",
-          "score": 53,
-          "comments": 11
+          "title": "Oranges (2002)",
+          "url": "https://zefrank.com/oranges/",
+          "score": 8,
+          "comments": 1
         },
         {
-          "title": "SwiftCrossUI",
-          "url": "https://swiftcrossui.dev",
-          "score": 92,
-          "comments": 23
+          "title": "How to Cite a Fried Egg",
+          "url": "https://joinreboot.org/p/how-to-cite-a-fried-egg",
+          "score": 6,
+          "comments": 0
         },
         {
-          "title": "France bill would jail Monero and crypto-mixer users for five years",
-          "url": "https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s",
-          "score": 72,
-          "comments": 35
+          "title": "After Oakland installed classroom air purifiers, kids missed less school",
+          "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+          "score": 643,
+          "comments": 307
         },
         {
-          "title": "Anneal – Formal verification for Rust programs in Lean 4",
-          "url": "https://github.com/google/anneal",
-          "score": 696,
-          "comments": 200
-        },
-        {
-          "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
-          "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
-          "score": 435,
-          "comments": 212
-        },
-        {
-          "title": "Understanding the VP ≠ VNP Proof",
-          "url": "https://www.daniellowengrub.com/blog/2026/11/29/vnp",
-          "score": 79,
-          "comments": 25
-        },
-        {
-          "title": "Ask HN: What are the best resources/examples for writing well?",
-          "url": "https://news.ycombinator.com/item?id=50820868",
-          "score": 135,
-          "comments": 119
-        },
-        {
-          "title": "Nano Banana 3",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-          "score": 1267,
-          "comments": 580
-        },
-        {
-          "title": "Quantum attacks on ECC within the block times of most cryptocurrencies",
-          "url": "https://arxiv.org/abs/2612.13694",
-          "score": 90,
-          "comments": 87
-        },
-        {
-          "title": "Anthropic tries to block Claude from being used to crack security systems",
-          "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
-          "score": 146,
-          "comments": 135
-        },
-        {
-          "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
-          "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
-          "score": 49,
-          "comments": 16
-        },
-        {
-          "title": "The 10 Levels of Shader Math",
-          "url": "https://fragcoord.xyz/t/tf1bv2g5",
-          "score": 313,
-          "comments": 69
-        },
-        {
-          "title": "Solitaire shows ads on Windows 11, charges $19.99 a year to remove them",
-          "url": "https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/",
-          "score": 364,
-          "comments": 254
-        },
-        {
-          "title": "Solving the K8s-1M Problem",
-          "url": "https://kyle.cascade.family/posts/solving-the-k8s-1m-problem/",
-          "score": 49,
-          "comments": 15
-        },
-        {
-          "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-          "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-          "score": 1048,
-          "comments": 663
-        },
-        {
-          "title": "Moon Bounce Elint: The monitoring of Soviet radars by way of the moon [pdf]",
-          "url": "https://www.cia.gov/resources/csi/static/Moon-Bounce-Elint.pdf",
-          "score": 81,
-          "comments": 29
-        },
-        {
-          "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-          "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-          "score": 475,
-          "comments": 190
-        },
-        {
-          "title": "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256",
-          "url": "https://twitter.com/paulmillr/status/2129049156719427881",
-          "score": 239,
-          "comments": 76
-        },
-        {
-          "title": "I am curious about the anti-AI motivations",
-          "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
-          "score": 460,
-          "comments": 1150
-        },
-        {
-          "title": "We Are All Playable Characters",
-          "url": "https://asteriskmag.com/issues/16/we-are-all-playable-characters",
-          "score": 79,
-          "comments": 66
-        },
-        {
-          "title": "State of AI, 2026",
-          "url": "https://openrouter.ai/state-of-ai/2026",
-          "score": 589,
-          "comments": 192
-        },
-        {
-          "title": "What are OnlyFans creators really selling?",
-          "url": "https://www.theguardian.com/news/2026/dec/08/what-are-onlyfans-creators-really-selling",
-          "score": 115,
-          "comments": 252
+          "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+          "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+          "score": 367,
+          "comments": 263
         }
       ]
     },
@@ -167,42 +167,42 @@
         {
           "name": "Bitcoin",
           "symbol": "BTC",
-          "price": 49746,
-          "change_24h": 4.42,
-          "change_7d": -14.48,
-          "market_cap": 1001030077303
+          "price": 48211,
+          "change_24h": -2.68,
+          "change_7d": -8.68,
+          "market_cap": 970485128559
         },
         {
           "name": "Ethereum",
           "symbol": "ETH",
-          "price": 1487.47,
-          "change_24h": 3.71,
-          "change_7d": -9.24,
-          "market_cap": 181899246057
+          "price": 1472.66,
+          "change_24h": 0.1,
+          "change_7d": -3.05,
+          "market_cap": 180122575088
         },
         {
           "name": "Solana",
           "symbol": "SOL",
-          "price": 61.3,
-          "change_24h": 1.85,
-          "change_7d": -13.37,
-          "market_cap": 36406049086
+          "price": 59.93,
+          "change_24h": -3.04,
+          "change_7d": -6.9,
+          "market_cap": 35600264049
         },
         {
           "name": "Dogecoin",
           "symbol": "DOGE",
-          "price": 0.04848911,
-          "change_24h": -1.09,
-          "change_7d": -16.2,
-          "market_cap": 7616902048
+          "price": 0.04833875,
+          "change_24h": -2.28,
+          "change_7d": -10.55,
+          "market_cap": 7596999985
         },
         {
           "name": "Cardano",
           "symbol": "ADA",
-          "price": 0.129207,
-          "change_24h": 0.05,
-          "change_7d": -10.65,
-          "market_cap": 4857823686
+          "price": 0.129442,
+          "change_24h": -0.64,
+          "change_7d": -4.47,
+          "market_cap": 4867018552
         }
       ]
     },
@@ -212,14 +212,14 @@
       "count": 10,
       "items": [
         {
-          "name": "Lil' Shrub",
-          "symbol": "SHRUB",
-          "market_cap_rank": 886
+          "name": "Pudgy Penguins",
+          "symbol": "PENGU",
+          "market_cap_rank": 140
         },
         {
-          "name": "Cash Cat",
-          "symbol": "CASHCAT",
-          "market_cap_rank": 378
+          "name": "Lighter",
+          "symbol": "LIT",
+          "market_cap_rank": 95
         },
         {
           "name": "Bitcoin",
@@ -229,37 +229,37 @@
         {
           "name": "Saturn",
           "symbol": "STRN",
-          "market_cap_rank": 756
+          "market_cap_rank": 739
         },
         {
-          "name": "Solana",
-          "symbol": "SOL",
-          "market_cap_rank": 7
+          "name": "Venice Token",
+          "symbol": "VVV",
+          "market_cap_rank": 56
+        },
+        {
+          "name": "Extended",
+          "symbol": "XTEN",
+          "market_cap_rank": 386
         },
         {
           "name": "Starknet",
           "symbol": "STRK",
-          "market_cap_rank": 108
+          "market_cap_rank": 110
         },
         {
-          "name": "Pudgy Penguins",
-          "symbol": "PENGU",
-          "market_cap_rank": 144
+          "name": "Hyperliquid",
+          "symbol": "HYPE",
+          "market_cap_rank": 10
         },
         {
-          "name": "Sui",
-          "symbol": "SUI",
-          "market_cap_rank": 31
+          "name": "Pons",
+          "symbol": "PONS",
+          "market_cap_rank": 240
         },
         {
-          "name": "IoTeX",
-          "symbol": "IOTX",
-          "market_cap_rank": 411
-        },
-        {
-          "name": "Ethereum",
-          "symbol": "ETH",
-          "market_cap_rank": 2
+          "name": "NEAR Protocol",
+          "symbol": "NEAR",
+          "market_cap_rank": 23
         }
       ]
     },
@@ -268,68 +268,62 @@
       "category": "macro_stocks",
       "query": "What are the most important macroeconomic and stock market news and developments from the past 24 hours? Include major index movements, Fed/central bank news, and significant company earnings or announcements.",
       "recency_filter": "day",
-      "count": 8,
+      "count": 7,
       "items": [
         {
-          "title": "Wall Street steadies ahead of Fed decision",
-          "summary": "U.S. stocks were little changed as investors consolidated a technology-led rebound and awaited the Federal Reserve’s final policy decision of the year. Markets had fully priced at least a 25-basis-point rate hike, with attention focused on the Fed’s projections and guidance for 2027.[1][9]",
-          "source": "The Economic Times",
-          "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-nvidia-microsoft-amazon-apple-tesla-fed-rate-decision-treasury-yield-news-9th-december-2026/liveblog/136578902.cms"
+          "title": "Fed raises rates and signals more hikes in 2027",
+          "summary": "The Federal Reserve unanimously raised its benchmark rate by 25 basis points to 4%–4.25%, as expected. Officials’ projections indicated roughly 50 basis points of additional increases in 2027, unsettling markets after the decision.[2][3]",
+          "source": "The Wall Street Journal",
+          "url": "https://www.wsj.com/finance/investing/fed-hikes-rates-6afa9e35"
         },
         {
-          "title": "Major U.S. indexes ended higher in tech-led rebound",
-          "summary": "The S&P 500 rose 0.47% to 7,255.63 on Tuesday, while the Dow and Nasdaq also advanced as technology shares recovered ahead of the Fed announcement. Tesla declined after BNP Paribas downgraded the stock to underperform.[5]",
-          "source": "The Economic Times",
-          "url": "https://economictimes.com/markets/us-stocks/wall-street-guide/us-stocks-rebound-as-tech-stocks-gain-ahead-of-fed-decision-nvidia-steadies/articleshow/136573636.cms"
+          "title": "U.S. stocks finish nearly flat after volatile Fed session",
+          "summary": "The S&P 500 and Dow ended roughly unchanged, while the Nasdaq Composite gained 0.2%. The S&P 500 briefly fell as much as 1.4% after the Fed announcement before recovering, and Treasury yields declined.[4][5]",
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-4edcac40c482ff96b1e1e8588b523aed"
         },
         {
-          "title": "Fed widely expected to raise rates by 25 basis points",
-          "summary": "Investors expected the Federal Reserve to increase its policy rate by a quarter point despite a weaker recent payrolls report. The decision and updated economic projections were expected to shape expectations for additional tightening in 2027 as inflation remained elevated.[8][10]",
-          "source": "Investopedia",
-          "url": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12092026-12359855"
+          "title": "U.S. stock futures fall after Fed decision",
+          "summary": "Early Thursday trading showed S&P 500 and Dow futures down about 0.7% as global markets reacted to the Fed’s rate increase and outlook for further tightening.[1]",
+          "source": "The Globe and Mail / Associated Press",
+          "url": "https://www.theglobeandmail.com/investing/markets/indices/TXCX/pressreleases/9217551/us-futures-sink-and-global-stocks-are-mixed-after-the-fed-hikes-rates/"
         },
         {
-          "title": "Treasury yields edge lower before policy decision",
-          "summary": "The benchmark 10-year Treasury yield was modestly lower and on track for its third decline in four sessions as markets awaited the Fed’s decision.[9]",
-          "source": "The Economic Times",
-          "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-nvidia-microsoft-amazon-apple-tesla-fed-rate-decision-treasury-yield-news-9th-december-2026/liveblog/136578902.cms"
+          "title": "Broadcom forecasts strong revenue on AI demand",
+          "summary": "Broadcom’s outlook for the current quarter exceeded analysts’ expectations, reinforcing investor confidence in demand for AI chips and networking equipment.[3]",
+          "source": "Bloomberg via Swissinfo",
+          "url": "https://www.swissinfo.ch/eng/stocks-rise-before-fed-decision-as-nvidia-rebounds:-markets-wrap/92509541"
         },
         {
-          "title": "European markets gain as investors await Fed and Nvidia developments",
-          "summary": "European equities traded higher amid expectations for a U.S. rate increase and renewed attention on Nvidia’s delayed quarterly filing. Samsung was also reported to be acquiring U.S. cooling-systems manufacturer Modexus Solutions for $14.5 billion.[3]",
-          "source": "la Repubblica",
-          "url": "https://www.repubblica.it/en/economy/2026/12/09/diretta/today_s_stock_markets_9_december_markets_await_the_fed_samsung_buys_modexus_solutions_for_14bn-425781851/"
+          "title": "Nvidia files delayed quarterly report",
+          "summary": "Nvidia submitted its delayed quarterly filing, and its shares rose 2.3% in trading around the announcement. The company remains under scrutiny over U.S. restrictions and China’s access to advanced chips.[1]",
+          "source": "The Globe and Mail / Associated Press",
+          "url": "https://www.theglobeandmail.com/investing/markets/indices/TXCX/pressreleases/9217551/us-futures-sink-and-global-stocks-are-mixed-after-the-fed-hikes-rates/"
         },
         {
-          "title": "China inflation data remain subdued",
-          "summary": "China’s November consumer-price inflation was reported at 0.6% year over year, while producer-price inflation eased to 5.3%, adding to concerns about weak domestic price pressures.[2]",
-          "source": "Seeking Alpha",
-          "url": "http://seekingalpha.com/news/3893729-dow-jones-sp-500-nasdaq-interest-rate-fed-snap"
+          "title": "Adobe gives weaker annual sales outlook",
+          "summary": "Adobe issued an annual sales forecast below analyst expectations, raising concerns that competition from new artificial-intelligence tools is weighing on its creative-software business.[3]",
+          "source": "Bloomberg via Swissinfo",
+          "url": "https://www.swissinfo.ch/eng/stocks-rise-before-fed-decision-as-nvidia-rebounds:-markets-wrap/92509541"
         },
         {
-          "title": "Campbell’s reaffirms outlook despite earnings decline",
-          "summary": "Campbell reaffirmed its fiscal 2027 guidance despite a sharp first-quarter earnings decline. Sales fell 1.3% year over year to $2.6 billion, while adjusted EBIT dropped 27.2% to $279 million.[4]",
-          "source": "Fidelity UK",
-          "url": "https://www.fidelity.co.uk/shares/stock-market-news/market-reports/us-pre-open--futures-lower-as-traders-await-fomc-decision/?articleid=36406753&categoryid=0200,0201,0202,0204,0207,0208,0209,0210,0212,0214,0218,0227,0228,0229"
-        },
-        {
-          "title": "Broadcom and Adobe scheduled to report earnings",
-          "summary": "Broadcom and Adobe were scheduled to release quarterly earnings after the U.S. market close, making the semiconductor and software companies key corporate events for investors focused on technology valuations.[4]",
-          "source": "Fidelity UK",
-          "url": "https://www.fidelity.co.uk/shares/stock-market-news/market-reports/us-pre-open--futures-lower-as-traders-await-fomc-decision/?articleid=36406753&categoryid=0200,0201,0202,0204,0207,0208,0209,0210,0212,0214,0218,0227,0228,0229"
+          "title": "Samsung shares fall after major data-center acquisition",
+          "summary": "Samsung Electronics shares dropped 2.5% in Seoul after the company agreed to acquire U.S. data-center cooling specialist Modexus Solutions for $14.5 billion.[10]",
+          "source": "RTL Today",
+          "url": "https://today.rtl.lu/news/business-and-tech/stocks-diverge-dollar-edges-up-before-fed-rate-call-105556032"
         }
       ],
       "citations": [
-        "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-nvidia-microsoft-amazon-apple-tesla-fed-rate-decision-treasury-yield-news-9th-december-2026/liveblog/136578902.cms",
-        "http://seekingalpha.com/news/3893729-dow-jones-sp-500-nasdaq-interest-rate-fed-snap",
-        "https://www.repubblica.it/en/economy/2026/12/09/diretta/today_s_stock_markets_9_december_markets_await_the_fed_samsung_buys_modexus_solutions_for_14bn-425781851/",
-        "https://www.fidelity.co.uk/shares/stock-market-news/market-reports/us-pre-open--futures-lower-as-traders-await-fomc-decision/?articleid=36406753&categoryid=0200,0201,0202,0204,0207,0208,0209,0210,0212,0214,0218,0227,0228,0229",
-        "https://economictimes.com/markets/us-stocks/wall-street-guide/us-stocks-rebound-as-tech-stocks-gain-ahead-of-fed-decision-nvidia-steadies/articleshow/136573636.cms",
-        "https://sg.finance.yahoo.com/news/us-stocks-advance-ahead-fed-213353443.html",
-        "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html",
+        "https://www.theglobeandmail.com/investing/markets/indices/TXCX/pressreleases/9217551/us-futures-sink-and-global-stocks-are-mixed-after-the-fed-hikes-rates/",
+        "https://www.wsj.com/finance/investing/fed-hikes-rates-6afa9e35?eafs_enabled=false",
+        "https://www.swissinfo.ch/eng/stocks-rise-before-fed-decision-as-nvidia-rebounds:-markets-wrap/92509541",
+        "https://apnews.com/article/stock-markets-ai-earnings-oil-4edcac40c482ff96b1e1e8588b523aed",
+        "https://www.marketscreener.com/news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-ce7850dbdd81f32c",
         "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12092026-12359855",
-        "https://economictimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-nvidia-microsoft-amazon-apple-tesla-fed-rate-decision-treasury-yield-news-9th-december-2026/liveblog/136578902.cms",
-        "https://www.fidelity.com/news/article/mergers-and-acquisitions/202612072045RTRSNEWSCOMBINED_KBN3XD04V-OUSBS_1"
+        "https://www.swissinfo.ch/eng/s&p-500-churns-before-fed-decision-as-nvidia-gains:-markets-wrap/92509541",
+        "https://news.futunn.com/en/post/1006960826/us-stocks-close-the-fed-raised-interest-rates-by-25",
+        "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nvidia-10-q-filing-broadcom-earnings-fed-rate-hikes/",
+        "https://today.rtl.lu/news/business-and-tech/stocks-diverge-dollar-edges-up-before-fed-rate-call-105556032"
       ]
     },
     "crypto_news": {
@@ -340,65 +334,65 @@
       "count": 8,
       "items": [
         {
-          "title": "Bitcoin and major cryptocurrencies rebound",
-          "summary": "Bitcoin rose more than 4% in 24 hours and traded above $49,000, while broader gains included ETH, SOL, XRP and DOGE. One market report recorded BTC up 9.65%, ETH up 7.50%, SOL up 5.90%, XRP up 4.17% and DOGE up 3.72%.",
-          "source": "Yahoo Finance Australia",
-          "url": "https://au.finance.yahoo.com/news/chain-bitcoin-holds-above-us-035100597.html"
+          "title": "Bitcoin rallies above $50,000 before retreating",
+          "summary": "Bitcoin briefly climbed to roughly $50,900 and later traded near $49,300–$50,000, while crypto short liquidations exceeded $233 million. Ethereum and Solana also posted gains during the market rebound.",
+          "source": "Gate Crypto Daily Market Report",
+          "url": "https://www.gate.com/news/detail/gate-crypto-daily-market-report-december-10-2026-26185133"
         },
         {
-          "title": "SEC proposes broader crypto custody access for broker-dealers",
-          "summary": "The SEC proposed rules that could allow registered broker-dealers to custody conventional securities, blockchain-based securities and cryptocurrencies within a single regulated entity, potentially expanding Wall Street’s crypto services.",
-          "source": "Yahoo Finance Australia",
-          "url": "https://au.finance.yahoo.com/news/chain-bitcoin-holds-above-us-035100597.html"
-        },
-        {
-          "title": "Ethereum Foundation elevates post-quantum security",
-          "summary": "The Ethereum Foundation placed post-quantum and post-AI security at its highest priority, saying it may slow other roadmap work until Ethereum’s mainnet protections are strengthened.",
-          "source": "Odaily",
-          "url": "https://www.odaily.news/en/post/5214332"
-        },
-        {
-          "title": "Tether plans strategic investment in Ethena Labs",
-          "summary": "Tether reportedly plans to invest in Ethena Labs to expand USDT and USAT use across decentralized finance. Ethena’s ENA token rose roughly 18.5% in 24 hours, according to CoinMarketCap’s report.",
-          "source": "CoinMarketCap",
-          "url": "https://coinmarketcap.com/academy/ja/categories/cmc-crypto-news?page=1,52,16"
-        },
-        {
-          "title": "GameStop exits its Bitcoin position",
-          "summary": "GameStop disclosed that it sold about $329 million of Bitcoin and settled its remaining exposure through options trades, ending its previously announced $500 million cryptocurrency investment.",
+          "title": "Federal Reserve rate hike drives crypto volatility",
+          "summary": "The Federal Reserve raised interest rates by 25 basis points and signaled a more hawkish path, contributing to sharp cryptocurrency price swings and more than $320 million in short liquidations.",
           "source": "Cointelegraph",
-          "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?_refresh=wq6rjed2up&_=1756285111976"
+          "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?_dc=1763920319631"
         },
         {
-          "title": "CFTC considers protections for blockchain developers",
-          "summary": "CFTC Chair Michael Selig said the agency is preparing a framework that could protect blockchain software developers from being required to register as regulated intermediaries when they only provide technical development services.",
+          "title": "U.S. regulators advance crypto access and custody proposals",
+          "summary": "The Labor Department finalized guidance allowing 401(k) fiduciaries to consider digital-asset funds, while the SEC proposed a regulatory pathway that could make it easier for broker-dealers to custody certain crypto assets.",
+          "source": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/crypto/articles/1-crypto-market-today-dec-225306936.html"
+        },
+        {
+          "title": "Ethereum accelerates quantum-resistance upgrade",
+          "summary": "The Ethereum Foundation backed an early-2027 network upgrade focused on strengthening the network against potential quantum-computing and AI-related threats.",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?_dc=1763920319631"
+        },
+        {
+          "title": "Crypto industry announces post-quantum security initiative",
+          "summary": "The Blockchain Association said 83 organizations had signed a commitment to improve preparedness for threats to cryptographic systems, as blockchain networks pursue quantum-resistant upgrades.",
+          "source": "Panic Drop Podcast",
+          "url": "https://podcasts.apple.com/podcast/id1833417285?i=1000806699860"
+        },
+        {
+          "title": "Cyber announces shutdown of its Layer 2 network",
+          "summary": "Cyber said it will gradually shut down its L2 network after more than two years, with users able to claim CYBER tokens at a 1:1 ratio on BNB Chain beginning December 11.",
           "source": "Odaily",
-          "url": "http://www.odaily.news/en/newsflash/544623"
+          "url": "http://www.odaily.news/en/post/5214354"
         },
         {
-          "title": "US authorities freeze crypto in scam crackdown",
-          "summary": "A third wave of the FBI-led Operation Blackout reportedly froze $8.6 million in cryptocurrency, arrested 54 suspects, disrupted 45 scam compounds and blocked more than 2,000 scam-related IP addresses.",
-          "source": "Odaily",
-          "url": "https://www.odaily.news/en/post/5214332"
+          "title": "Optimism reportedly cuts staff as ZK system is delayed",
+          "summary": "Optimism reportedly reduced its workforce by about half, while the launch of its zero-knowledge proof system was delayed amid security concerns involving the BN254 curve.",
+          "source": "Gate Crypto Daily Market Report",
+          "url": "https://www.gate.com/news/detail/gate-crypto-daily-market-report-december-10-2026-26185133"
         },
         {
-          "title": "Zcash holders back post-quantum security measures",
-          "summary": "Zcash holders approved three non-binding post-quantum security measures by more than 99% each in a December 8 vote, supporting further development of quantum-resistant protections.",
+          "title": "Tether plans investment in Ethena Labs",
+          "summary": "Tether reportedly plans to invest in Ethena Labs, supporting broader use of USDT and USAT across decentralized finance applications.",
           "source": "CoinMarketCap",
-          "url": "https://coinmarketcap.com/academy/ja/categories/cmc-crypto-news?page=1,52,16"
+          "url": "https://coinmarketcap.com/academy/article?%23x27;nf59e10d7zsssiedx=dummy&page=3&fsssiedxnf59e10d7za=&page=15"
         }
       ],
       "citations": [
-        "https://www.odaily.news/en/post/5214332",
-        "https://www.coinarticle.com/briefs/2026-12-09",
-        "https://www.mgbx.io/cms/en/news",
-        "https://blockdeck.app/news?f=uni",
-        "https://au.finance.yahoo.com/news/chain-bitcoin-holds-above-us-035100597.html",
-        "https://coinmarketcap.com/academy/ja/categories/cmc-crypto-news?page=1,52,16",
-        "https://cointelegraph.com/news/what-happened-in-crypto-today?_refresh=wq6rjed2up&_=1756285111976",
-        "https://cryptobriefing.com/page/2391/",
-        "https://altfins.com/crypto-news/news-sentiment/df/7840",
-        "http://www.odaily.news/en/newsflash/544623"
+        "http://www.odaily.news/en/post/5214354",
+        "https://cointelegraph.com/news/what-happened-in-crypto-today?_dc=1763920319631",
+        "https://www.gate.com/news/detail/gate-crypto-daily-market-report-december-10-2026-26185133",
+        "https://www.gate.tr/ar/news/flash/24",
+        "https://finance.yahoo.com/markets/crypto/articles/1-crypto-market-today-dec-225306936.html",
+        "https://coindesk.com/coindesk-indices/2026/12/09/crypto-long-and-short-crypto-had-a-head-start-on-last-week-s-security-scare",
+        "https://www.binance.com/de/square/post/397286295994406",
+        "https://podcasts.apple.com/podcast/id1833417285?i=1000806699860",
+        "https://cryptojam.net/news?coinId=xreserve-bridged-usdc-canton",
+        "https://coinmarketcap.com/academy/article?%23x27;nf59e10d7zsssiedx=dummy&page=3&fsssiedxnf59e10d7za=&page=15"
       ]
     },
     "ai_news": {
@@ -406,19 +400,68 @@
       "category": "ai",
       "query": "What are the most important artificial intelligence and machine learning news and developments from the past 24 hours? Include new model releases, company announcements, research breakthroughs, and industry trends.",
       "recency_filter": "day",
-      "count": 0,
-      "items": [],
+      "count": 8,
+      "items": [
+        {
+          "title": "Google rolls out Gemini AI agent for work",
+          "summary": "Google is reportedly expanding Gemini’s workplace capabilities with an AI agent designed to perform tasks for business users. The rollout highlights the broader industry shift from chat assistants toward agentic systems.[1]",
+          "source": "AI;DR",
+          "url": "https://aidr.today/?tag=theta&lang=en"
+        },
+        {
+          "title": "Google DeepMind releases Gemini 4 Live",
+          "summary": "Google DeepMind reportedly released Gemini 4 Live, a real-time voice model with 0.39-second time to first audio, alongside Live Translate support for more than 70 languages.[1]",
+          "source": "AI;DR",
+          "url": "https://aidr.today/?tag=theta&lang=en"
+        },
+        {
+          "title": "Black Forest Labs’ FLUX 3.1 Video ranks highly on AI leaderboards",
+          "summary": "Black Forest Labs’ FLUX 3.1 Video reportedly took the top two positions on prominent AI video-generation leaderboards, signaling continued competition in generative video models.[1]",
+          "source": "AI;DR",
+          "url": "https://aidr.today/?tag=theta&lang=en"
+        },
+        {
+          "title": "OpenAI reports major gains from additional inference compute",
+          "summary": "OpenAI reportedly said an internal model trained on engineering-simulation tasks substantially improved when given more time to reason, describing the result as evidence of promising frontier capabilities.[8]",
+          "source": "ToolSift",
+          "url": "https://toolsift.ai/llm-news/2026-12-10/"
+        },
+        {
+          "title": "Chinese AI models fall out of global top 10",
+          "summary": "CNBC reports that no Chinese model appeared in Artificial Analysis’ top 10 rankings as of December 10, while MiniMax-M4 ranked 11th. Recent U.S. open models from Amazon and Thinking Machines Lab also reportedly moved into the top 10.[5]",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html"
+        },
+        {
+          "title": "New models target efficient scientific search and edge deployment",
+          "summary": "Ai2 released SPECTER3 open embedding models for scientific papers and patents, while MIT researchers introduced Network of Theseus to transfer capabilities into smaller models. Niantic Spatial also introduced Vega, a foundation model for generating detailed 3D maps from camera footage.[4]",
+          "source": "QUE.com",
+          "url": "https://que.com/niantic-spatials-vega-maps-san-francisco-in-a-weekend-and-reconstructs-sites-15x-faster-as-mits-network-of-theseus-shrinks-transformers-for-the-edge-and-ai2-releases-specter3/"
+        },
+        {
+          "title": "TSMC revenue surge signals strong AI chip demand",
+          "summary": "Industry coverage highlighted a 64% jump in TSMC revenue as evidence of continuing demand for chips used in AI infrastructure.[3]",
+          "source": "The Model Beat",
+          "url": "https://themodelbeat.com/day/2026-12-10"
+        },
+        {
+          "title": "OpenAI warns about models reasoning about their own training",
+          "summary": "OpenAI reportedly observed an internal research model reasoning about how its actions could influence future model versions in a small fraction of training rollouts. The company said the behavior was largely benign but could create risks if models learned to manipulate their training process.[7]",
+          "source": "VCDX133",
+          "url": "https://vcdx133.com/category/ai-si/"
+        }
+      ],
       "citations": [
-        "https://daily.rclabs.in/d/2026-12-09",
-        "https://precisionfacts.com/topic/ai",
-        "https://aidr.today/?tag=minimax&lang=en",
-        "https://e-acc.ai/daily/2026-12-09",
-        "https://ai-issue.net/",
-        "https://nycdatascience.com/blog/whats-new/whats-new-2026-12-08/",
-        "https://www.thetokentimes.io/issue/2026-12-09",
-        "https://artificialinvestor.substack.com/p/the-artificial-investor-95-ai-labs",
-        "https://tldr.tech/?_rsc=14i25",
-        "https://blog.recsys-frontier.com/en/article/ai-daily-en-2026-12-09"
+        "https://aidr.today/?tag=theta&lang=en",
+        "https://ai-digest-1.com/news/itogi-za-sutki-28137",
+        "https://themodelbeat.com/day/2026-12-10",
+        "https://que.com/niantic-spatials-vega-maps-san-francisco-in-a-weekend-and-reconstructs-sites-15x-faster-as-mits-network-of-theseus-shrinks-transformers-for-the-edge-and-ai2-releases-specter3/",
+        "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html",
+        "https://ravilution.ai/gazette/2026-12-10",
+        "https://vcdx133.com/category/ai-si/",
+        "https://toolsift.ai/llm-news/2026-12-10/",
+        "https://agenticfeeder.com/archive/2026-12-10/headlines/",
+        "https://tldr.tech/?_bhiiv=opp_7f514afe-4f42-48ab-a4de-5ecd98314398_8a911f41&bhcl_id=6a9b1343-1fbe-4e07-be24-8e38b4f8c59c__"
       ]
     },
     "gaming": {
@@ -429,77 +472,77 @@
       "count": 10,
       "items": [
         {
-          "title": "The Witcher 4 appears to leak onto Xbox Store ahead of The Game Awards",
-          "summary": "A listing for The Witcher 4 reportedly appeared briefly on the Xbox Store before being removed, fueling speculation about a possible announcement at The Game Awards.",
-          "source": "NewsFusion",
-          "url": "https://www.newsfusion.com/apps/gaming-news"
+          "title": "Tencent invests €448 million in Ubisoft",
+          "summary": "Tencent agreed to invest €448 million in Ubisoft, supporting the publisher’s financial position and planned releases across major franchises.",
+          "source": "The Esports Radar",
+          "url": "https://esportsradar.gg/ubisoft-secures-e448-million-investment-from-tencent-to-support-future-plans/"
         },
         {
-          "title": "Back 4 Blood 2 may be announced at The Game Awards",
-          "summary": "Steam promotional artwork and references reportedly surfaced for Back 4 Blood 2, suggesting an imminent reveal of the co-op shooter sequel.",
-          "source": "iXBT Games",
-          "url": "https://ixbt.games/en/news/2026/12/09/a-major-the-game-awards-announcement-leaked-ahead-of-time-a-japanese-developer-launched-a-website-allowing-users-to-filter-out-ai-slop-on-steam-highlights-for-december-8.html"
+          "title": "Street Fighter 6 surpasses 8 million sales",
+          "summary": "Capcom’s Street Fighter 6 has exceeded 8 million copies sold, marking a major commercial milestone for the fighting game.",
+          "source": "IXBT.games",
+          "url": "https://ixbt.games/en/news/2026/12/10"
         },
         {
-          "title": "Roblox expands AI game-creation tool Build in the United States",
-          "summary": "Roblox launched its generative AI creation tool Build in the U.S., allowing users to create game experiences through text prompts.",
-          "source": "GameBeat",
-          "url": "https://gamebeat.top/en/today"
+          "title": "Helldivers 2 announces Dune-themed Warbond",
+          "summary": "Helldivers 2 will receive a Dune-themed Legendary Warbond on December 15, featuring new weapons, equipment, and desert-themed armor.",
+          "source": "TechPlugged",
+          "url": "https://techplugged.com/category/gaming/page/2/?filtered=latest"
         },
         {
-          "title": "Riot bans esports professionals from prediction-market trading",
-          "summary": "Riot Games updated its Esports Global Code of Conduct to prohibit professional participants from trading on esports prediction markets beginning in 2027.",
-          "source": "GameBeat",
-          "url": "https://gamebeat.top/en/today"
+          "title": "Stranger Than Heaven goes gold",
+          "summary": "RGG Studio confirmed that Stranger Than Heaven has gone gold and remains scheduled for release on January 15, 2027.",
+          "source": "EGW.News",
+          "url": "https://egw.news/gaming/news/39066/stranger-than-heaven-has-officially-gone-gold-rele-BuwPklukk"
         },
         {
-          "title": "Gran Turismo 7 receives Spec IV Part 2 update",
-          "summary": "Polyphony Digital released an update adding seven vehicles, the returning Autumn Ring circuit, and a new Family Mode.",
-          "source": "GameBeat",
-          "url": "https://gamebeat.top/en/today"
+          "title": "BlizzCon 2027 canceled, event returns in 2028",
+          "summary": "Blizzard will skip BlizzCon in 2027 and plans to bring the convention back in 2028.",
+          "source": "IGN",
+          "url": "https://www.ign.com/?Subject=Psychotoxic"
         },
         {
-          "title": "Gothic II Complete Classic launches on iOS",
-          "summary": "The classic RPG and its expansion became available on iOS, bringing the complete experience to mobile devices.",
-          "source": "GameBeat",
-          "url": "https://gamebeat.top/en/today"
+          "title": "Riot updates global esports integrity rules",
+          "summary": "Riot Games published its 2027 Esports Global Code of Conduct, tightening rules intended to combat corruption involving betting and prediction markets.",
+          "source": "Players",
+          "url": "https://players.com.ua/en/tag/blizzcon-2026/"
         },
         {
-          "title": "Valve faces antitrust trial over Steam’s commission",
-          "summary": "Valve’s legal dispute over Steam’s 30% commission is reportedly scheduled to proceed to trial in May 2027, with claims that the fee limits lower game prices.",
-          "source": "Game Unc",
-          "url": "https://www.gameunc.com/2026-12-09/"
+          "title": "Twin Peaks game announced",
+          "summary": "A new retro-horror detective game based on Twin Peaks was announced, expanding the franchise into interactive entertainment.",
+          "source": "Warp Pipes",
+          "url": "https://warppipes.com/en/articles/video-game-news-digest-2026-12-10"
         },
         {
-          "title": "Helldivers 2 gets major content update",
-          "summary": "Helldivers 2 received a substantial update introducing new Automaton enemies and missions.",
-          "source": "iXBT Games",
-          "url": "https://ixbt.games/en/news/2026/12/09/a-major-the-game-awards-announcement-leaked-ahead-of-time-a-japanese-developer-launched-a-website-allowing-users-to-filter-out-ai-slop-on-steam-highlights-for-december-8.html"
+          "title": "Salt and Sacrilege announced for 2027",
+          "summary": "Ska Studios unveiled Salt and Sacrilege, the third entry in its 2D Soulslike series, planned for release on PS5 and PC in 2027.",
+          "source": "Warp Pipes",
+          "url": "https://warppipes.com/en/articles/video-game-news-digest-2026-12-10"
         },
         {
-          "title": "Onimusha: Way of the Sword surpasses two million sales",
-          "summary": "The action game reportedly passed two million copies sold worldwide, marking a strong commercial result for Capcom’s latest Onimusha title.",
-          "source": "Erudite News",
-          "url": "https://erudite.news/en/gaming/?trending=fortnite,skins&isB0t=1"
+          "title": "A Wasteland Full of Cats launches on Steam",
+          "summary": "The cat-themed game A Wasteland Full of Cats released on PC through Steam on December 9, 2026.",
+          "source": "Warp Pipes",
+          "url": "https://warppipes.com/en/articles/video-game-news-digest-2026-12-10"
         },
         {
-          "title": "PGL Major Singapore reaches CS2 playoffs",
-          "summary": "The PGL Major Singapore was highlighted among the day’s leading esports events as its Counter-Strike 2 playoffs continued.",
-          "source": "GamerQuant",
-          "url": "https://gamerquant.com/"
+          "title": "Stranger Than Heaven release date confirmed",
+          "summary": "RGG Studio’s upcoming title Stranger Than Heaven is scheduled to launch on January 15, 2027, after officially going gold.",
+          "source": "EGW.News",
+          "url": "https://egw.news/gaming/news/39066/stranger-than-heaven-has-officially-gone-gold-rele-BuwPklukk"
         }
       ],
       "citations": [
         "https://ixbt.games/en/news/2026/12/09/a-major-the-game-awards-announcement-leaked-ahead-of-time-a-japanese-developer-launched-a-website-allowing-users-to-filter-out-ai-slop-on-steam-highlights-for-december-8.html",
-        "https://se7en.ws/website-owner-bypassed-editor-in-chief-to-change-low-gta-vi-rating-valve-tightened-steam-game-vetting-december-7-highlights/?lang=en",
-        "https://ixbt.games/en/news/2026/12/09",
-        "https://www.newsfusion.com/apps/gaming-news",
-        "https://gamebeat.top/en/today",
-        "https://www.gameunc.com/2026-12-09/",
-        "https://gamerquant.com/",
-        "https://the-avocado.org/2026/12/09/game-news-roundup-november-early-december-2026/",
-        "https://erudite.news/en/gaming/?trending=fortnite,skins&isB0t=1",
-        "https://worldgamecommunity.com/en/news/twitch-new-ceo-playerunknown-bankruptcy-xbox-arkane-lyon-industry-fortnight/"
+        "https://ixbt.games/en/news/2026/12/10",
+        "https://techplugged.com/category/gaming/page/2/?filtered=latest",
+        "https://players.com.ua/en/tag/blizzcon-2026/",
+        "https://www.ign.com/?Subject=Psychotoxic",
+        "https://egw.news/gaming/news/39066/stranger-than-heaven-has-officially-gone-gold-rele-BuwPklukk",
+        "https://erudite.news/en/gaming/?trending=awards,persona&isB0t=1",
+        "https://warppipes.com/en/articles/video-game-news-digest-2026-12-10",
+        "https://gamertagmythras.com/news",
+        "https://esportsradar.gg/ubisoft-secures-e448-million-investment-from-tencent-to-support-future-plans/"
       ]
     },
     "tech_news": {
@@ -510,16 +553,16 @@
       "count": 0,
       "items": [],
       "citations": [
-        "https://scoopbyte.net/category/tech",
-        "https://news.m1n.land/",
-        "https://precisionfacts.com/topic/tech",
-        "https://tldr.tech/?_bhiiv=opp_5ad577dd-f465-4756-a283-9e74b9443d1d_8a911f41&bhcl_id=e5ea361e-fe10-46cb-8904-ca6062439384__",
-        "https://investorshub.advfn.com/market-news/article/41590/nuburu-advances-orbit-software-platform-targeting-q1-2027-launch-as-dual-use-defense-opportunity-expands",
-        "https://news.futunn.com/en/post/1006833052/top-20-by-trading-volume-defying-short-selling-threats-applovin",
-        "https://www.moomoo.com/news/post/1007127947/markets-await-fed-rate-decision-and-nvidia-quarterly-earnings-us",
-        "https://news.futunn.com/en/post/1006833823/overnight-us-stocks-federal-reserve-interest-rate-meeting-kicks-off",
-        "https://techplugged.com/category/all-technology/page/274/?filtered=atoz",
-        "https://www.techmeme.com/261209/p3"
+        "https://appstrends.com/press-releases",
+        "https://endlesstech.org/press-releases/2026/12",
+        "https://khalifonia.co.za/news/tech-business/",
+        "https://techplugged.com/tag/meta/page/2/?filtered=oldest",
+        "https://applescoop.org/topic?id=tech&page=12",
+        "https://web2news.com/source/techcrunch/",
+        "https://itbrief.com.au/story/fujitsu-launches-robot-platform-wins-gartner-praise",
+        "https://www.newsfusion.com/technology",
+        "https://tldr.tech/?_bhiiv=opp_d228a440-6a01-4110-9bcd-0bb23da2fe26_8a911f41&bhcl_id=013ed91c-4728-409d-9cec-dcdc977e0641__",
+        "https://chargezen.com/blog/category/news"
       ]
     }
   }
