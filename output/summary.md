@@ -1,25 +1,25 @@
 # Daily Briefing
 
-*Generated: 2026-12-11 08:51 UTC*
+*Generated: 2026-12-12 05:03 UTC*
 
 Here is a concise executive briefing based on the provided raw news and market data:
 
-1. **Market Overview**: The global stock market experienced a sell-off, with the S&P 500, Nasdaq 100, and Dow Jones losing 2.9%, 3.2%, and 3.1%, respectively, due to a hawkish Fed outlook and renewed AI-financing concerns. The cryptocurrency market also declined, with Bitcoin falling nearly 5% and other major assets such as Ethereum, Solana, and XRP also declining. The current prices of major cryptocurrencies are: Bitcoin ($46,660), Ethereum ($1,445.07), Solana ($56.96), Dogecoin ($0.0470655), and Cardano ($0.124484).
+1. **Market Overview**: The US stock market experienced a sharp selloff, with the Dow Jones down 3.13%, the S&P 500 down 2.91%, and the Nasdaq Composite down 3.03% due to hawkish Fed comments and concerns about AI financing. Bitcoin fell below $47,000, and the crypto market faced significant liquidations. Major indexes are on track for significant weekly losses.
 
-2. **Tech & AI**: Broadcom reported stronger-than-expected quarterly results, helped by demand for artificial-intelligence chips, and raised its fiscal 2027 AI-revenue forecast to $125 billion. Nvidia shares fell 5.5% amid concerns about financing challenges facing data-center partners and heightened scrutiny of its China-related chip sales. DeepSeek is weighing a $250 billion IPO, with a potential filing by February.
+2. **Tech & AI**: Notable developments include the introduction of GPT-6.3 Astra, which is reportedly 1 point behind Claude Fable 5.2 at a lower cost per task. Additionally, Broadcom exceeded earnings expectations and raised its 2027 AI-revenue forecast. TensorFlow has entered maintenance mode, and there are concerns about AI financing and valuations.
 
-3. **Gaming & Entertainment**: There is no significant gaming news in the provided data.
+3. **Gaming & Entertainment**: A user-built a retro game console for their kids, which garnered significant attention on Hacker News. France's first electronic instrument library is set to open in Saint-Denis, which may be of interest to those in the music and entertainment industry.
 
 4. **Key Insights**:
-* The global stock market is experiencing a sell-off due to a hawkish Fed outlook and renewed AI-financing concerns.
-* The cryptocurrency market is also declining, with Bitcoin falling nearly 5% and other major assets such as Ethereum, Solana, and XRP also declining.
-* Demand for artificial-intelligence chips is driving growth in the tech sector, with Broadcom raising its fiscal 2027 AI-revenue forecast to $125 billion.
-* Nvidia is facing challenges due to financing concerns and regulatory scrutiny.
-* DeepSeek is considering a $250 billion IPO, which could be a significant development in the tech sector.
+* The Federal Reserve raised its policy rate and projected further tightening, contributing to the market selloff.
+* AI financing and valuations are under scrutiny, with some companies like Broadcom performing well despite broader concerns.
+* The crypto market is experiencing significant price movements and regulatory developments, including the FDIC's approval of a stablecoin rule and the EU's provisional agreement on a digital euro framework.
+* Companies like Costco are reporting strong quarterly earnings, while others like Oracle and Micron are upcoming, which may impact market sentiment.
+* The RISC-V ISA manuals have been ratified as ISO/IEC 26791 international standards, which may have implications for the tech industry.
 
 5. **Watch List**: 
-* The Federal Reserve's interest rate decisions and their impact on the global stock market.
-* The performance of major cryptocurrencies such as Bitcoin, Ethereum, and Solana.
-* The development of artificial-intelligence chips and their demand in the tech sector.
-* Nvidia's stock performance and its ability to address financing concerns and regulatory scrutiny.
-* DeepSeek's potential IPO and its impact on the tech sector.
+* Upcoming earnings reports from major tech companies like Oracle and Micron.
+* Further developments in AI financing and valuations.
+* Regulatory updates in the crypto space, including the implementation of the stablecoin rule and the digital euro framework.
+* Market reaction to the Federal Reserve's policy decisions and economic data releases.
+* The performance of companies like Broadcom and Costco, which may impact sector-wide sentiment.
