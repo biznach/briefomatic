@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T21:45:39.836005+00:00",
-  "generated_at_human": "2026-12-17 21:45 UTC",
+  "generated_at": "2026-12-18T03:53:07.493225+00:00",
+  "generated_at_human": "2026-12-18 03:53 UTC",
   "raw_data": {
     "hackernews": {
       "source": "hackernews",
@@ -10,38 +10,116 @@
         {
           "title": "Mistral 5 Nano and Flash",
           "url": "https://mistral.ai/news/mistral-5/",
-          "score": 576,
-          "comments": 186
+          "score": 1077,
+          "comments": 298
         },
         {
           "title": "Bill C-22's passage is a generational mistake",
           "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
-          "score": 1072,
-          "comments": 289
+          "score": 1335,
+          "comments": 369
         },
         {
-          "title": "9.6 CVE in RedHat's Keycloak actively being exploited",
+          "title": "Gmail \"Send as\" for third-party accounts is staying",
+          "url": "https://support.google.com/mail/answer/17101213?hl=en",
+          "score": 104,
+          "comments": 42
+        },
+        {
+          "title": "Keycloak authentication bypass/account takeover vulnerability",
           "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
-          "score": 81,
-          "comments": 14
-        },
-        {
-          "title": "Google Search now forcing login after 30 results",
-          "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
-          "score": 170,
-          "comments": 110
+          "score": 304,
+          "comments": 84
         },
         {
           "title": "Goodbye Electron: Native desktop and web on Rune",
           "url": "https://opencode.ai/changelog/v2.6.0",
-          "score": 710,
-          "comments": 394
+          "score": 846,
+          "comments": 491
+        },
+        {
+          "title": "Internet Friends",
+          "url": "https://xkcd.com/3338/",
+          "score": 2125,
+          "comments": 433
+        },
+        {
+          "title": "Mathocalypse Tracker",
+          "url": "https://defensesindepth.bio/mathocalypse-tracker/",
+          "score": 78,
+          "comments": 61
+        },
+        {
+          "title": "1Password autofill leaked name, email and partial card numbers",
+          "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+          "score": 375,
+          "comments": 184
+        },
+        {
+          "title": "Magnolia, a free post-quantum CA operated in Europe",
+          "url": "https://blog.magnolia-ca.eu/hello/",
+          "score": 198,
+          "comments": 26
+        },
+        {
+          "title": "Claude Conjectures",
+          "url": "https://www.anthropic.com/conjectures",
+          "score": 524,
+          "comments": 309
         },
         {
           "title": "Unshredding the Epstein Files",
           "url": "https://thijs.net/posts/epstein-files-unshredded",
-          "score": 230,
-          "comments": 57
+          "score": 491,
+          "comments": 178
+        },
+        {
+          "title": "Π1: Expanding the Horizon of Physical Autonomy",
+          "url": "https://www.pi.website/blog/pi1",
+          "score": 61,
+          "comments": 10
+        },
+        {
+          "title": "UK House of Lords to be scrapped in Burnham's 10-year plan",
+          "url": "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt",
+          "score": 300,
+          "comments": 315
+        },
+        {
+          "title": "Google Search now forcing login after 30 results",
+          "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
+          "score": 404,
+          "comments": 232
+        },
+        {
+          "title": "BX3D Engine for NES",
+          "url": "https://www.bxfoundry.com/bx3d/",
+          "score": 137,
+          "comments": 18
+        },
+        {
+          "title": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
+          "url": "https://github.com/FedNazar/KittenRed",
+          "score": 58,
+          "comments": 16
+        },
+        {
+          "title": "Ask HN: Google disabled my company's billing mail out of the blue",
+          "url": "https://news.ycombinator.com/item?id=50936177",
+          "score": 652,
+          "comments": 253
+        },
+        {
+          "title": "Evolving a Coding Font for Astigmatism",
+          "url": "https://healeycodes.com/evolving-a-coding-font-for-astigmatism",
+          "score": 198,
+          "comments": 54
+        },
+        {
+          "title": "Own Your Phone",
+          "url": "https://www.ownyourphone.org/",
+          "score": 1765,
+          "comments": 509
         },
         {
           "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
@@ -50,112 +128,34 @@
           "comments": 0
         },
         {
-          "title": "Claude Conjectures",
-          "url": "https://www.anthropic.com/conjectures",
-          "score": 377,
-          "comments": 210
-        },
-        {
-          "title": "1Password autofill leaked name, email and partial card numbers",
-          "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
-          "score": 185,
+          "title": "Superconductivity in high-pressure hydrides confirmed near the ice point",
+          "url": "https://www.mpic.de/6132695/superconductivity-in-high-pressure-hydrides",
+          "score": 113,
           "comments": 94
         },
         {
-          "title": "AI companies said the quiet part out loud",
-          "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
-          "score": 11,
-          "comments": 0
+          "title": "Reflections on xkcd's “Internet Friends”",
+          "url": "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/",
+          "score": 463,
+          "comments": 326
         },
         {
-          "title": "Superconductivity in high-pressure hydrides confirmed near the ice point",
-          "url": "https://www.mpic.de/6132695/superconductivity-in-high-pressure-hydrides",
-          "score": 64,
-          "comments": 67
+          "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
+          "url": "https://whiteboard.build/",
+          "score": 39,
+          "comments": 15
         },
         {
           "title": "Mojo v1.3.0",
           "url": "https://mojolang.org/releases/v1.3.0/",
-          "score": 61,
-          "comments": 19
-        },
-        {
-          "title": "Internet Friends",
-          "url": "https://xkcd.com/3338/",
-          "score": 1236,
-          "comments": 256
-        },
-        {
-          "title": "BX3D Engine for NES",
-          "url": "https://www.bxfoundry.com/bx3d/",
-          "score": 47,
-          "comments": 3
-        },
-        {
-          "title": "Ask HN: Google disabled my company's billing mail out of the blue",
-          "url": "https://news.ycombinator.com/item?id=50936177",
-          "score": 551,
-          "comments": 217
-        },
-        {
-          "title": "Sergey Brin's remaking of Google",
-          "url": "https://www.ft.com/content/7ec715e0-e1f3-42d4-89d1-d5ee9f63baa0",
-          "score": 87,
-          "comments": 41
-        },
-        {
-          "title": "Go 1.28 Release Candidate is released",
-          "url": "https://go.dev/doc/go1.28",
-          "score": 126,
-          "comments": 56
-        },
-        {
-          "title": "Evolving a Coding Font for Astigmatism",
-          "url": "https://healeycodes.com/evolving-a-coding-font-for-astigmatism",
-          "score": 133,
-          "comments": 44
-        },
-        {
-          "title": "UK House of Lords to be replaced with elected Senate",
-          "url": "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt",
-          "score": 141,
-          "comments": 123
-        },
-        {
-          "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
-          "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
-          "score": 204,
-          "comments": 76
-        },
-        {
-          "title": "USB Lidar",
-          "url": "https://github.com/RemiFM/USB-LiDAR-VL53L9",
-          "score": 154,
-          "comments": 46
-        },
-        {
-          "title": "Bumbition – An alternative route to success in life",
-          "url": "https://www.noahpinion.blog/p/bumbition",
-          "score": 90,
-          "comments": 56
-        },
-        {
-          "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
-          "url": "https://news.ycombinator.com/item?id=50933107",
-          "score": 653,
-          "comments": 308
-        },
-        {
-          "title": "Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM",
-          "url": "https://openii.gs/",
-          "score": 21,
-          "comments": 5
+          "score": 114,
+          "comments": 38
         },
         {
           "title": "Pixel art for an incompetent artist",
           "url": "https://www.jonashietala.se/blog/2026/12/14/pixel_art_for_an_incompetent_artist/",
-          "score": 176,
-          "comments": 105
+          "score": 238,
+          "comments": 125
         }
       ]
     },
@@ -167,42 +167,42 @@
         {
           "name": "Bitcoin",
           "symbol": "BTC",
-          "price": 45827,
-          "change_24h": 4.21,
-          "change_7d": -2.94,
-          "market_cap": 922109649786
+          "price": 44687,
+          "change_24h": -0.77,
+          "change_7d": -5.85,
+          "market_cap": 899224173738
         },
         {
           "name": "Ethereum",
           "symbol": "ETH",
-          "price": 1487.07,
-          "change_24h": 10.15,
-          "change_7d": 1.19,
-          "market_cap": 181876297025
+          "price": 1426.77,
+          "change_24h": 2.2,
+          "change_7d": -2.51,
+          "market_cap": 174494960123
         },
         {
           "name": "Solana",
           "symbol": "SOL",
-          "price": 57.75,
-          "change_24h": 6.86,
-          "change_7d": -2.3,
-          "market_cap": 34393091699
+          "price": 55.52,
+          "change_24h": 0.19,
+          "change_7d": -5.28,
+          "market_cap": 33067568948
         },
         {
           "name": "Dogecoin",
           "symbol": "DOGE",
-          "price": 0.04700931,
-          "change_24h": 7.8,
-          "change_7d": -1.37,
-          "market_cap": 7388819450
+          "price": 0.04581026,
+          "change_24h": 2.1,
+          "change_7d": -3.85,
+          "market_cap": 7201586555
         },
         {
           "name": "Cardano",
           "symbol": "ADA",
-          "price": 0.129748,
-          "change_24h": 8.7,
-          "change_7d": 2.14,
-          "market_cap": 4879772110
+          "price": 0.128526,
+          "change_24h": 5.72,
+          "change_7d": 2.13,
+          "market_cap": 4833834169
         }
       ]
     },
@@ -214,7 +214,7 @@
         {
           "name": "NATIX Network",
           "symbol": "NATIX",
-          "market_cap_rank": 815
+          "market_cap_rank": 802
         },
         {
           "name": "Bitcoin",
@@ -222,14 +222,14 @@
           "market_cap_rank": 1
         },
         {
-          "name": "Ethena",
-          "symbol": "ENA",
-          "market_cap_rank": 48
+          "name": "Chainlink",
+          "symbol": "LINK",
+          "market_cap_rank": 16
         },
         {
-          "name": "Ethereum",
-          "symbol": "ETH",
-          "market_cap_rank": 2
+          "name": "Velo",
+          "symbol": "VELO",
+          "market_cap_rank": 527
         },
         {
           "name": "Solana",
@@ -237,29 +237,29 @@
           "market_cap_rank": 7
         },
         {
-          "name": "Ethena USDe",
-          "symbol": "USDE",
-          "market_cap_rank": 19
+          "name": "Ethena",
+          "symbol": "ENA",
+          "market_cap_rank": 47
         },
         {
-          "name": "Aave",
-          "symbol": "AAVE",
-          "market_cap_rank": 53
+          "name": "Pump.fun",
+          "symbol": "PUMP",
+          "market_cap_rank": 68
         },
         {
-          "name": "Bittensor",
-          "symbol": "TAO",
-          "market_cap_rank": 42
+          "name": "Pearl",
+          "symbol": "PEARL",
+          "market_cap_rank": 79
         },
         {
-          "name": "Monad",
-          "symbol": "MON",
-          "market_cap_rank": 136
+          "name": "Aero",
+          "symbol": "AERO",
+          "market_cap_rank": 119
         },
         {
-          "name": "Notcoin",
-          "symbol": "NOT",
-          "market_cap_rank": 490
+          "name": "Akedo",
+          "symbol": "AKE",
+          "market_cap_rank": 893
         }
       ]
     },
@@ -268,68 +268,62 @@
       "category": "macro_stocks",
       "query": "What are the most important macroeconomic and stock market news and developments from the past 24 hours? Include major index movements, Fed/central bank news, and significant company earnings or announcements.",
       "recency_filter": "day",
-      "count": 8,
+      "count": 7,
       "items": [
         {
-          "title": "U.S. stocks surge as AI rally accelerates",
-          "summary": "The S&P 500 jumped 3.2%, the Dow gained more than 1,000 points, and the Nasdaq 100 rose about 4% as Nvidia and other AI-related stocks extended their rebound.[1][2]",
-          "source": "The Associated Press",
-          "url": "https://apnews.com/article/stocks-markets-ai-oil-rates-6594b5c3c6efd1493441d36fc1199bab"
-        },
-        {
-          "title": "ECB raises interest rates as inflation remains elevated",
-          "summary": "The European Central Bank increased its policy rate by 25 basis points to 2.75% and raised inflation projections for the next two years, reinforcing concerns about persistent price pressures.[2][8]",
-          "source": "SWI swissinfo.ch",
-          "url": "https://www.swissinfo.ch/eng/tech-fuels-stock-recovery-as-bonds-lose-haven-bid:-markets-wrap/92556389"
-        },
-        {
-          "title": "U.S. jobless claims fall to multidecade low",
-          "summary": "Initial unemployment claims declined to their lowest level in more than 57 years, signaling continued labor-market resilience and potentially strengthening expectations for additional Federal Reserve rate increases in 2027.[2][3]",
+          "title": "U.S. stocks surge as AI and semiconductor shares rally",
+          "summary": "The S&P 500 rose 3.2%, the Nasdaq Composite gained 4.1% and the Dow advanced 2.2% on Thursday, led by Nvidia and other AI-linked shares.[1][2]",
           "source": "Reuters",
-          "url": "https://www.fidelity.com/news/article/us-markets/202612171027RTRSNEWSCOMBINED_L3N47S138_1"
+          "url": "https://www.marketscreener.com/index.php/news/trading-day-nvidia-supercharges-wall-street-surge-ce7850dddc8df623"
         },
         {
-          "title": "Fed officials signal further rate hikes may be needed",
-          "summary": "Cleveland Fed President Beth Hammack said she sees more rate increases ahead, echoing hawkish comments from New York Fed President John Williams earlier in the week.[3]",
+          "title": "ECB raises interest rates and signals further tightening risk",
+          "summary": "The European Central Bank increased rates by 25 basis points and raised inflation forecasts, while officials left the door open to additional hikes as energy costs pressure prices.[1][2]",
           "source": "Reuters",
-          "url": "https://www.fidelity.com/news/article/us-markets/202612171027RTRSNEWSCOMBINED_L3N47S138_1"
+          "url": "https://www.theolympian.com/news/nation-world/national/article318600761.html"
         },
         {
-          "title": "Oil prices rise on Middle East shipping disruptions",
-          "summary": "Oil prices climbed more than 3% as repeated attacks on shipping in the Middle East reduced confidence in an expected global supply surplus.[8]",
-          "source": "France 24",
-          "url": "https://www.france24.com/en/live-news/20261217-tech-firms-resume-gains-on-fresh-ai-linked-optimism"
+          "title": "Bank of England unexpectedly holds interest rates steady",
+          "summary": "The Bank of England kept its policy rate unchanged in a close 5-to-4 vote, contrasting with the ECB’s hike and intensifying divergence among major central banks.[1][2]",
+          "source": "Reuters",
+          "url": "https://www.marketscreener.com/index.php/news/trading-day-nvidia-supercharges-wall-street-surge-ce7850dddc8df623"
         },
         {
-          "title": "Lennar shares fall after earnings miss",
-          "summary": "Homebuilder Lennar dropped 6.5% after reporting sales and profit below Wall Street expectations, while weaker-than-expected housing-start data added to concerns about the sector.[4]",
-          "source": "The Star Tribune",
-          "url": "https://www.startribune.com/asian-shares-advance-led-by-tech-stocks-after-wall-street-rallies-to-its-best-day-in-weeks/601947852"
+          "title": "Fed official sees more rate increases ahead",
+          "summary": "Cleveland Fed President Beth Hammack said she expects additional U.S. rate increases, as resilient labor-market data and inflation risks remain central to the policy outlook.[1]",
+          "source": "Reuters",
+          "url": "https://www.theolympian.com/news/nation-world/national/article318600761.html"
         },
         {
-          "title": "Micron shares rise ahead of earnings",
-          "summary": "Micron Technology gained roughly 7% ahead of its earnings report, following strong investor interest in semiconductor and AI-related stocks.[1]",
-          "source": "The Associated Press",
-          "url": "https://apnews.com/article/stocks-markets-ai-oil-rates-6594b5c3c6efd1493441d36fc1199bab"
+          "title": "Micron reports strong results but shares turn volatile",
+          "summary": "Micron reported fiscal first-quarter 2027 results amid strong AI-related memory demand; its stock initially benefited from expectations but later whipsawed after the earnings release.[1][2]",
+          "source": "Reuters",
+          "url": "https://www.etnet.com.hk/www/eng/stocks/realtime/quote_news_detail.php?section=related&newsid=20261218282&page=1&code=1211"
         },
         {
-          "title": "TSMC confirms major Texas chip investment",
-          "summary": "Taiwan Semiconductor Manufacturing Company confirmed plans to invest $22.6 billion in new chip factories in Texas, highlighting continued expansion of U.S.-based semiconductor capacity.[10]",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html"
+          "title": "Nvidia leads historic semiconductor rebound",
+          "summary": "Nvidia shares jumped roughly 12%, while AMD gained about 11.6%, helping drive the Nasdaq’s more than 4% advance as easing regulatory concerns and stronger AI-demand expectations boosted chip stocks.[1][2]",
+          "source": "Reuters",
+          "url": "https://www.marketscreener.com/index.php/news/trading-day-nvidia-supercharges-wall-street-surge-ce7850dddc8df623"
+        },
+        {
+          "title": "U.S. jobless claims fall, signaling resilient labor demand",
+          "summary": "Initial unemployment claims declined to about 181,000, reinforcing evidence that the labor market remains relatively firm despite broader economic uncertainty.[1]",
+          "source": "TradingKey",
+          "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262353369-nasdaq-surges-ai-stocks-rebound-nvidia-tradingkey"
         }
       ],
       "citations": [
-        "https://apnews.com/article/stocks-markets-ai-oil-rates-6594b5c3c6efd1493441d36fc1199bab",
-        "https://www.swissinfo.ch/eng/tech-fuels-stock-recovery-as-bonds-lose-haven-bid:-markets-wrap/92556389",
-        "https://www.fidelity.com/news/article/us-markets/202612171027RTRSNEWSCOMBINED_L3N47S138_1",
-        "https://www.startribune.com/asian-shares-advance-led-by-tech-stocks-after-wall-street-rallies-to-its-best-day-in-weeks/601947852",
-        "https://cmg-cmg-tv-10080-prod.cdn.arcpublishing.com/news/business/asian-shares-advance/CGKXT5PETY2M3BLLBBQKPR2F54/",
-        "https://raymondjames.websol.barchart.com/?module=stockDetail&region=US&selected=news&storyID=35878814&symbol=IREN",
-        "https://www.msn.com/en-us/money/top-stocks/stocks-settle-lower-on-the-prospects-of-higher-interest-rates/ar-AA2jD5Wn",
-        "https://www.france24.com/en/live-news/20261217-tech-firms-resume-gains-on-fresh-ai-linked-optimism",
-        "https://www.msn.com/en-us/money/top-stocks/stock-market-today-dow-jones-s-p-500-futures-fall-as-november-cpi-matches-estimates-jobless-claims-rise-avgo-adbe-mtn-resorts-in-focus-updated/ar-AA2jghKh",
-        "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html"
+        "https://www.pressdemocrat.com/2026/12/17/tech-wall-street/",
+        "https://www.etnet.com.hk/www/eng/stocks/realtime/quote_news_detail.php?section=related&newsid=20261218282&page=1&code=1211",
+        "https://www.newsday.com/business/stocks-markets-ai-oil-rates-v47197",
+        "https://thewallstreetrepublic.substack.com/p/nvidia-jumps-1175-and-amd-rallies",
+        "https://cmg-cmg-tv-10090-prod.cdn.arcpublishing.com/news/business/asian-shares-advance/CGKXT5PETY2M3BLLBBQKPR2F54/",
+        "https://www.theolympian.com/news/nation-world/national/article318600761.html",
+        "https://www.tradingkey.com/analysis/stocks/us-stocks/262353369-nasdaq-surges-ai-stocks-rebound-nvidia-tradingkey",
+        "https://www.rmoutlook.com/national-business/nvidia-and-other-ai-stocks-lead-wall-street-higher-again-13142095",
+        "https://www.marketscreener.com/index.php/news/trading-day-nvidia-supercharges-wall-street-surge-ce7850dddc8df623",
+        "https://www.reuters.com/business/retail-consumer/global-markets-view-europe-2026-12-17"
       ]
     },
     "crypto_news": {
@@ -337,68 +331,74 @@
       "category": "crypto_news",
       "query": "What are the most significant cryptocurrency and blockchain news from the past 24 hours? Include major price movements, regulatory news, and notable project developments.",
       "recency_filter": "day",
-      "count": 8,
+      "count": 9,
       "items": [
         {
-          "title": "Bitcoin falls below $43,000 as ETF outflows accelerate",
-          "summary": "Bitcoin dropped below $43,000 and was reported down about 5% over 24 hours. US spot Bitcoin ETFs recorded nearly $780 million in cumulative outflows over four trading days, adding pressure to the market.",
-          "source": "Cointelegraph",
-          "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?t=1740181424815"
+          "title": "Crypto market rebounds; Ether leads major coins",
+          "summary": "Bitcoin rose about 1.77% while Ether moved above 1,500 USDT, following a sharp rebound that pushed Bitcoin back above $46,000 and Ether up roughly 13% in 24 hours. Short liquidations reportedly exceeded $374 million.[1][2]",
+          "source": "Odaily; The Crypto Basic",
+          "url": "https://www.odaily.com.cn/en/post/5214484"
         },
         {
-          "title": "EU targets crypto platforms in new Russia sanctions package",
-          "summary": "The European Union’s 22nd sanctions package reportedly bans transactions with 19 crypto and payment platforms and adds restrictions involving Kyrgyzstan-based services and financial intermediaries.",
+          "title": "EU sanctions crypto and payment platforms linked to Russia",
+          "summary": "The European Union’s 22nd sanctions package targeted 19 cryptocurrency and payment platforms and added seven crypto-mining companies to its sanctions list.[2][3]",
+          "source": "The Crypto Basic; Cointelegraph",
+          "url": "https://thecryptobasic.com/2026/12/17/tcb-daily-edition-what-happened-in-crypto-on-december-17-2026/"
+        },
+        {
+          "title": "Block to pay $964.4 million over anti-money-laundering violations",
+          "summary": "Block agreed to pay a reported $964.4 million in connection with anti-money-laundering violations, including a net payment of approximately $764.4 million.[1]",
+          "source": "Odaily",
+          "url": "https://www.odaily.com.cn/en/post/5214484"
+        },
+        {
+          "title": "Crypto theft losses reportedly reach record $10 billion in 2026",
+          "summary": "Chainalysis data cited by industry coverage indicates cryptocurrency theft losses more than doubled in 2026, reaching approximately $10 billion.[1][5]",
+          "source": "Odaily; AiCoin",
+          "url": "https://www.aicoin.com/en/article/563396"
+        },
+        {
+          "title": "LayerZero announces post-quantum security upgrades for Zero",
+          "summary": "LayerZero said its Zero blockchain will undergo an eight-week quantum-security upgrade, with additional changes planned for custody and consensus and a target of end-to-end protection by February 5, 2027.[5][7]",
+          "source": "AiCoin; Crypto.world",
+          "url": "https://www.aicoin.com/en/article/563396"
+        },
+        {
+          "title": "XRP Ledger tests quantum-resistant signatures",
+          "summary": "The XRP Ledger reportedly began testing four quantum-resistant signature systems as blockchain projects accelerate preparations for potential cryptographic threats.[2]",
           "source": "The Crypto Basic",
           "url": "https://thecryptobasic.com/2026/12/17/tcb-daily-edition-what-happened-in-crypto-on-december-17-2026/"
         },
         {
-          "title": "SEC staff outlines treatment of some DeFi lending activities",
-          "summary": "US Securities and Exchange Commission staff reportedly indicated that certain decentralized-finance lending pools may not require registration, potentially clarifying compliance expectations for some protocols.",
-          "source": "Raw News",
-          "url": "https://news.grep3.com/day/2026-12-17/raw"
-        },
-        {
-          "title": "XRP Ledger tests quantum-resistant signature systems",
-          "summary": "The XRP Ledger reportedly began testing four quantum-resistant signature systems as blockchain networks accelerate preparations for potential future threats to existing cryptography.",
+          "title": "Zcash activates NU8 network upgrade",
+          "summary": "Zcash activated its NU8 upgrade at block height 3,685,000.[2]",
           "source": "The Crypto Basic",
           "url": "https://thecryptobasic.com/2026/12/17/tcb-daily-edition-what-happened-in-crypto-on-december-17-2026/"
         },
         {
-          "title": "Solana launches SBI Solana Global",
-          "summary": "Solana announced that SBI Solana Global has gone live, marking a notable development in the ecosystem’s institutional and international expansion efforts.",
-          "source": "Odaily",
-          "url": "http://www.odaily.news/en/newsflash?page=302"
+          "title": "Tornado Cash users warned about possible cryptographic attack",
+          "summary": "Ethereum researcher Justin Drake urged Tornado Cash users to withdraw funds, citing a plausible threat involving BN254 cryptography.[3][7]",
+          "source": "Cointelegraph; Crypto.world",
+          "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?_nocache=1760483655440"
         },
         {
-          "title": "South Korea plans registration rules for crypto referral marketing",
-          "summary": "South Korea’s Financial Services Commission reportedly plans to require registration for virtual-asset referral marketers and create a digital-asset advisory category covering referral marketing and paid chatroom-style services.",
-          "source": "Odaily",
-          "url": "http://www.odaily.news/en/newsflash?page=302"
-        },
-        {
-          "title": "Zcash activates quantum-resistant payments",
-          "summary": "Zcash reportedly activated quantum-resistant payments in its latest network upgrade, positioning the privacy-focused blockchain among projects advancing post-quantum security.",
-          "source": "Raw News",
-          "url": "https://news.grep3.com/day/2026-12-17/raw"
-        },
-        {
-          "title": "Initia token surges despite another reported hack",
-          "summary": "Initia’s token reportedly gained more than 25% in one day despite the project experiencing its third hack in eight weeks, highlighting continued volatility and security concerns around the project.",
-          "source": "Raw News",
-          "url": "https://news.grep3.com/day/2026-12-17/raw"
+          "title": "Rome Protocol launches Rubicon chain on Polygon Agglayer",
+          "summary": "Rome Protocol’s Rubicon chain went live on Polygon’s Agglayer mainnet, connecting Solana with routes from Ethereum, X Layer and Katana.[7]",
+          "source": "Crypto.world",
+          "url": "https://crypto.world/daily/2026-12-18"
         }
       ],
       "citations": [
-        "https://cointelegraph.com/news/what-happened-in-crypto-today?t=1740181424815",
-        "https://cryptobriefing.com/page/55/",
-        "https://news.bacoor.io/pulse/9525/",
-        "http://www.odaily.news/en/newsflash?page=302",
+        "https://www.odaily.com.cn/en/post/5214484",
         "https://thecryptobasic.com/2026/12/17/tcb-daily-edition-what-happened-in-crypto-on-december-17-2026/",
-        "http://www.odaily.news/en/newsflash?page=38",
-        "https://news.grep3.com/day/2026-12-17/raw",
-        "https://coinmarketcap.com/academy/categories/coinmarketcap-news?page=3,12,54",
-        "https://coinmarketcap.com/academy/cs/categories/cmc-crypto-news?;;slug=cmc-crypto-news&;page=31&;page=42",
-        "https://news.bacoor.io/pulse/9500/"
+        "https://cointelegraph.com/news/what-happened-in-crypto-today?_nocache=1760483655440",
+        "https://cryptobriefing.com/page/111/",
+        "https://www.aicoin.com/en/article/563396",
+        "https://cointelegraph.com/news/what-happened-in-crypto-today?t=1740181424815",
+        "https://crypto.world/daily/2026-12-18",
+        "https://altfins.com/crypto-news/news-sentiment/df/6646",
+        "https://altfins.com/crypto-news/news-sentiment/df/12132",
+        "https://coinmarketcap.com/academy/uk/categories/cmc-crypto-news?%253Bpage=1&%253Bslug=cmc-crypto-news&page=18"
       ]
     },
     "ai_news": {
@@ -406,68 +406,62 @@
       "category": "ai",
       "query": "What are the most important artificial intelligence and machine learning news and developments from the past 24 hours? Include new model releases, company announcements, research breakthroughs, and industry trends.",
       "recency_filter": "day",
-      "count": 8,
+      "count": 7,
       "items": [
         {
-          "title": "Google DeepMind launches Gemini Titanium for cybersecurity",
-          "summary": "Google introduced Gemini Titanium, a restricted-access model designed for vulnerability discovery, exploit-chain validation, binary analysis, and automated patching. Reports say researchers identified more than 100 previously unknown vulnerabilities during early testing.",
-          "source": "Artificial Prism",
-          "url": "https://artificialprism.com/daily/2026-12-17/"
+          "title": "Anthropic publishes Claude-generated biology conjectures",
+          "summary": "Anthropic released a catalog of biology hypotheses generated by Claude-based agents and offered up to $100 million in funding and support for scientists who experimentally test them.[1][6]",
+          "source": "AGI Hunt",
+          "url": "https://agihunt.info/en/daily/2026-12-18"
         },
         {
-          "title": "Physical Intelligence releases π1 robotics model and raises $1.5 billion",
-          "summary": "Physical Intelligence unveiled π1, a general-purpose robot model intended to extend the duration and complexity of autonomous physical tasks. The company reportedly raised more than $1.5 billion at a valuation of about $20.6 billion.",
-          "source": "vcdx133.com",
+          "title": "Mistral and NVIDIA preview open-weight Mistral 5 models",
+          "summary": "Mistral and NVIDIA announced Mistral 5 Nano and Flash, new open-weight models positioned for strong performance and more efficient deployment.[1][2]",
+          "source": "AI News Daily",
+          "url": "https://trckrai.com/news/2026-12-18"
+        },
+        {
+          "title": "Meta opens Muse Realtime Voice to developers",
+          "summary": "Meta introduced its Muse Realtime Voice speech-to-speech model and made it available to outside developers, alongside reported updates to its Muse video and image models.[1][6]",
+          "source": "AGI Hunt",
+          "url": "https://agihunt.info/en/daily/2026-12-18"
+        },
+        {
+          "title": "Google releases EmbeddingGemma for biomedical applications",
+          "summary": "Google released EmbeddingGemma for biomedicine, an open multimodal embedding model designed to represent medical images, clinical text, and single-cell data in a shared space for search and classification.[1][3]",
+          "source": "AGI Hunt",
+          "url": "https://agihunt.info/en/daily/2026-12-18"
+        },
+        {
+          "title": "Thinking Machines Lab releases Inkling Interaction",
+          "summary": "Thinking Machines Lab opened Inkling Interaction for trial, presenting a real-time interaction model designed for full-duplex, voice-based work rather than conversation alone.[1][6]",
+          "source": "AI News Daily",
+          "url": "https://aihot.news/en/daily/2026-12-18"
+        },
+        {
+          "title": "Physical Intelligence unveils pi1 robotics model",
+          "summary": "Physical Intelligence reportedly raised more than $1.5 billion at a $20.6 billion valuation while unveiling its pi1 model, which targets longer-horizon robot task execution.[5][10]",
+          "source": "VCDX133",
           "url": "https://vcdx133.com/2026/12/17/ai-daily-dec-17-2026/"
         },
         {
-          "title": "Replit acquires open-source coding-agent company Cline",
-          "summary": "Replit announced the acquisition of Cline, an open-source AI coding agent, reflecting continued consolidation in software-development tools and autonomous programming.",
-          "source": "AI.info",
-          "url": "https://ai.info/es/daily/2026-12-17"
-        },
-        {
-          "title": "Anthropic and Arm collaborate on Model Hardware Standard",
-          "summary": "Anthropic named Arm as a leading co-developer of the Model Hardware Standard, a research-preview specification intended to help AI agents interact safely with physical devices, sensors, and robot fleets.",
-          "source": "AI Daily Digest",
-          "url": "https://kd-agentic.hashnode.dev/ai-daily-digest-december-17-2026-deepmind-ships-gemini-titanium-replit-buys-cline-and-samsung-bets-1"
-        },
-        {
-          "title": "Google introduces Gemini Live models for real-time voice interaction",
-          "summary": "Google released Gemini Live 1 and Gemini Live Duplex 1, models designed for real-time, multimodal conversations in which systems can listen, speak, and respond concurrently across more than 70 languages.",
-          "source": "vcdx133.com",
-          "url": "https://vcdx133.com/2026/12/17/ai-daily-dec-17-2026/"
-        },
-        {
-          "title": "Databricks reportedly raises $4 billion at $236 billion valuation",
-          "summary": "Databricks was reported to have raised $4 billion, underscoring continued investor demand for enterprise AI infrastructure and data platforms.",
-          "source": "ArxivAI",
-          "url": "https://arxivai.com/issue-30.html"
-        },
-        {
-          "title": "NVIDIA releases AutoFA research preview for agent evaluation",
-          "summary": "NVIDIA announced AutoFA, an open-source research preview that analyzes agent traces, detects recurring evaluation failures, and converts them into repeatable checks for testing AI systems.",
-          "source": "AI Matrix Map",
-          "url": "https://aimatrixmap.com/latest"
-        },
-        {
-          "title": "Amazon reportedly releases 1.1-trillion-parameter open model",
-          "summary": "Amazon was reported to have released Ergo, an open-weight mixture-of-experts model with 1.1 trillion total parameters and approximately 55 billion active parameters per inference step.",
-          "source": "AI Hot Radar",
-          "url": "https://aihotradar.com/en/digest/2026-12-17"
+          "title": "Major AI companies announce model and product updates",
+          "summary": "Google, Meta, Anthropic, and OpenAI were reported to have released or announced significant updates spanning real-time voice, video generation, cybersecurity, music generation, and agentic models.[8][9]",
+          "source": "World Attention",
+          "url": "https://worldattention.com/stories/december-2026-global-ai-model-and-product-releases-new-models-and-product-features-fa63145e01"
         }
       ],
       "citations": [
-        "https://artificialprism.com/daily/2026-12-17/",
-        "https://ai-v5.github.io/LLMNews/en/",
-        "https://ai.info/es/daily/2026-12-17",
-        "https://kd-agentic.hashnode.dev/ai-daily-digest-december-17-2026-deepmind-ships-gemini-titanium-replit-buys-cline-and-samsung-bets-1",
+        "https://agihunt.info/en/daily/2026-12-18",
+        "https://trckrai.com/news/2026-12-18",
+        "https://aitimeline.news/en/Daily/2026-12-18-X%E6%97%A5%E6%8A%A5/",
+        "https://ailetter.ai.kr/en/d/2026-12-18",
         "https://vcdx133.com/2026/12/17/ai-daily-dec-17-2026/",
-        "https://aimatrixmap.com/latest",
-        "https://aihotradar.com/en/digest/2026-12-17",
-        "https://arxivai.com/issue-30.html",
-        "https://iyooo.com/en/news/day/2026-12-17/",
-        "https://sixsixai.com/news/2026-12-17-ai-news/"
+        "https://aihot.news/en/daily/2026-12-18",
+        "https://nhip.verai.vn/en/2026-12-18",
+        "https://worldattention.com/stories/december-2026-global-ai-model-and-product-releases-by-google-meta-anthropic-and-openai-fa63145e01",
+        "https://aibriefs.news/briefing/2026-12-18",
+        "https://mmlong818.github.io/ai-pulse/day/2026-12-18.html"
       ]
     },
     "gaming": {
@@ -475,80 +469,19 @@
       "category": "gaming",
       "query": "What are the most notable video game and gaming industry news from the past 24 hours? Include game releases, announcements, esports, and industry developments.",
       "recency_filter": "day",
-      "count": 10,
-      "items": [
-        {
-          "title": "EA and Savvy Games Group to Merge",
-          "summary": "Electronic Arts is set to combine with Saudi Arabia’s Savvy Games Group under the new Savvy Entertainment entity, marking a major gaming-industry consolidation.",
-          "source": "Patch Notes",
-          "url": "https://patchnotes.fyi/overviews/daily/2026-12-17"
-        },
-        {
-          "title": "Squadron 42 Gets 2027 Release Date",
-          "summary": "Cloud Imperium Games has set June 30, 2027, as the release date for Squadron 42, the long-awaited single-player companion to Star Citizen.",
-          "source": "Patch Notes",
-          "url": "https://patchnotes.fyi/overviews/daily/2026-12-17"
-        },
-        {
-          "title": "Mega Man: Dual Override Dated for April 2027",
-          "summary": "Capcom announced that Mega Man: Dual Override will launch on April 23, 2027.",
-          "source": "Patch Notes",
-          "url": "https://patchnotes.fyi/overviews/daily/2026-12-17"
-        },
-        {
-          "title": "GTA VI Sets U.S. Sales Record",
-          "summary": "Grand Theft Auto VI reportedly achieved the biggest U.S. video-game launch by dollar sales, according to Circana data cited in gaming coverage.",
-          "source": "Meridian News",
-          "url": "https://meridian.news/t/game-recording/2/"
-        },
-        {
-          "title": "007 First Light Arrives on Amazon Luna",
-          "summary": "The James Bond origin-story game 007 First Light became available on Amazon Luna.",
-          "source": "Variety",
-          "url": "https://variety.com/2026/digital/news/gaming-news-roundup-week-december-14-1236976812/"
-        },
-        {
-          "title": "Roblox RIVALS Added to Esports Nations Cup",
-          "summary": "Roblox and the Esports Foundation announced a partnership that will bring the shooter RIVALS into the inaugural Esports Nations Cup program and expand competitive-gaming access.",
-          "source": "Players",
-          "url": "https://players.com.ua/en/tag/control-resonant/"
-        },
-        {
-          "title": "Bungie Announces Free Starter Edition for Marathon",
-          "summary": "Bungie announced plans for a free starter edition of its extraction shooter Marathon, scheduled to launch next year.",
-          "source": "GamesCopia",
-          "url": "https://gamescopia.com/news/2026_12_17"
-        },
-        {
-          "title": "Avengers: Doomsday Coming to Fortnite",
-          "summary": "Fortnite is preparing an in-game promotion tied to Marvel’s Avengers: Doomsday, which is scheduled to reach theaters on December 18.",
-          "source": "Variety",
-          "url": "https://variety.com/2026/digital/news/gaming-news-roundup-week-december-14-1236976812/"
-        },
-        {
-          "title": "Pragmata Surpasses 3 Million Copies Sold",
-          "summary": "Capcom’s Pragmata has reportedly passed three million copies sold, according to a gaming-news roundup.",
-          "source": "Warp Pipes",
-          "url": "https://warppipes.com/en/articles/video-game-news-digest-2026-12-17"
-        },
-        {
-          "title": "Rocket League Season 25 Launches",
-          "summary": "Psyonix released Rocket League Season 25: Hall of Fame, adding new cars and ranked-play updates.",
-          "source": "Players",
-          "url": "https://players.com.ua/en/tag/control-resonant/"
-        }
-      ],
+      "count": 0,
+      "items": [],
       "citations": [
         "https://se7en.ws/insider-names-first-unreal-engine-6-game-kotor-remake-developers-rule-out-generative-ai-december-15-highlights/?lang=en",
-        "https://patchnotes.fyi/overviews/daily/2026-12-17",
+        "https://nordic.ign.com/content/?desktop&page=3",
+        "https://vgtimes.com/games/paper.io-2/releases/",
+        "https://nordic.ign.com/pc?page=2",
         "https://meridian.news/t/game-recording/2/",
-        "https://variety.com/2026/digital/news/gaming-news-roundup-week-december-14-1236976812/",
+        "https://everythinggaming.org/news?story=TheGamer-https://www.thegamer.com/minute-cryptic-answers-hints-december-15-2026/",
+        "https://creators.spotify.com/pod/profile/sidescrollerspodcast/episodes/The-Game-Awards-PAY-TO-PLAY-SCANDAL--AI-SLOP-TAKE-OVER-Streaming--More--Side-Scrollers-Live-e3ufnhs",
+        "https://www.ign.com/?subject=2001nooneplayed",
         "https://fredrichani.com/gaming-news-roundup-dec-17-2026/",
-        "https://warppipes.com/en/articles/video-game-news-digest-2026-12-17",
-        "https://players.com.ua/en/tag/control-resonant/",
-        "https://streamerpitch.com/news",
-        "https://players.com.ua/en/tag/call-of-duty-black-ops-8/",
-        "https://gamescopia.com/news/2026_12_17"
+        "https://in.ign.com/india?page=2"
       ]
     },
     "tech_news": {
@@ -559,16 +492,16 @@
       "count": 0,
       "items": [],
       "citations": [
-        "https://www.yourtrace.online/brief/2026-12-17",
-        "https://signalnewslexington.com/press-releases/224915/pocket-surpasses-200m-in-annualized-revenue-run-rate-doubling-in-just-four-months/",
-        "https://techcrunch.com/?target=blank",
-        "https://tldr.tech/?_bhiiv=opp_6133d599-b402-4e72-9e78-cb1c0fe402bb_8a911f41&bhcl_id=739cd8c2-4090-4fc2-800b-df9222d12f25__",
-        "https://voiceofmscs.com/news/voice-of-mscs-tech-ai-brief-openai-skydive-google-gemini-agent-u-s-assembled-mac-mini-ai-zero-data-retention-leaks-and-nber-teacher-ai-gains-dec-15-2026/",
-        "https://www.msn.com/en-us/news/other/evening-digest-apple-sign-85b-deal-with-micron-us-states-sue-ai-giants/ar-AA2jJFCO",
-        "https://www.fidelity.com/news/article/technology/202612171200PRIMZONEFULLFEED9897846",
+        "https://www.reuters.com/technology/?outputType=chromeless",
+        "https://www.delcomnews.com/technology",
+        "https://particle.news/?ref=cluster:4667651",
+        "https://techtrendsnewsupdate.substack.com/p/tech-trends-news-update-coffee-break-945",
         "https://www.morningstar.com/news/pr-newswire/20261217cn23010/dogness-unveils-wireless-ai-pet-feeders-at-the-2026-master-concept-solution-day-in-shenzhen-advancing-smart-pet-care-applications",
-        "https://thetechthatmatters.com/archive/2026-12-17",
-        "https://www.wsj.com/Technology"
+        "https://www.inquirer.com/wires/ap/ap-top-technology-news-526-pm-est-20261217.html",
+        "https://www.businesstoday.in/technology-1",
+        "https://techcrunch.com/?target=blank",
+        "https://itbusinesstoday.com/tag/news/page/10/",
+        "https://www.prnewswire.com/news-releases/business-technology-latest-news/business-technology-latest-news-list/?page=4&pagesize=25?kare_0-2d_blank%5C%5C%5C%22_blank%5C%5C%5C%22"
       ]
     }
   }
