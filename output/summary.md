@@ -1,25 +1,26 @@
 # Daily Briefing
 
-*Generated: 2026-12-24 13:12 UTC*
+*Generated: 2026-12-24 22:28 UTC*
 
 Here is your executive briefing:
 
-1. **Market Overview**: The US stock market rebounded with the Dow gaining 0.7%, the Nasdaq 1.1%, and the S&P 500 roughly 0.6%-0.8%. Bitcoin trades near $48,000, with other cryptocurrencies experiencing volatility. The 10-year Treasury yield remains elevated above 5% after stronger-than-expected inflation data.
+1. **Market Overview**: Major US indexes (Dow, S&P 500, Nasdaq) rose in the Christmas Eve session, extending a recent rebound. The crypto market also rallied, with Bitcoin approaching $50,000 and Ethereum advancing. Key cryptocurrencies like Solana, Dogecoin, and Cardano saw gains, with Bitcoin's market capitalization reaching $992 billion.
 
-2. **Tech & AI**: Nvidia's CEO Jensen Huang announced that the company will now focus on being a frontier AI model company. Meta's smart glasses have been banned in the Netherlands due to privacy concerns. There are also advancements in AI technology, including the launch of EthBench, a benchmark evaluating AI models against Ethereum protocol specifications.
+2. **Tech & AI**: OpenAI Codex has stopped composing original music, and open-source AI backers are organizing for a Washington fight. Jensen Huang announced that Nvidia will now be a frontier AI model company. Additionally, a Dutch court ordered Meta to halt sales of smart glasses in the Netherlands.
 
-3. **Gaming & Entertainment**: There is no significant gaming news in the provided data. However, a notable project called Shellvetica has gained attention, which is a font with syntax highlighting baked into it.
+3. **Gaming & Entertainment**: There is no significant gaming news in the provided data. However, a user-built a live commentator for their kids' table hockey game, and someone rebuilt 5.3 km of the Berlin Wall in 3D with its 1984 graffiti.
 
 4. **Key Insights**:
-* The US stock market is experiencing a rebound, driven by technology and chip shares recovery.
-* Expectations for further Fed hikes have increased due to stronger-than-expected inflation data.
-* The cryptocurrency market is experiencing volatility, with Bitcoin trading near $48,000 and other cryptocurrencies like Zcash surging due to post-quantum security concerns.
-* Advancements in AI technology continue, with a focus on frontier AI models and post-quantum cryptography.
-* Regulatory news includes the US Treasury finalizing GENIUS Act stablecoin rules and the Ethereum Foundation launching EthBench.
+* The US and China have extended their tariff-capping agreement, reducing near-term risks of additional tariffs.
+* Sticky US inflation reinforces hawkish Fed expectations, with a high probability of a January rate hike.
+* The crypto market is rallying, with Bitcoin rising toward $50,000 and Ethereum advancing, amid optimism around post-quantum cryptography.
+* Ukraine has imposed a 23% tax on cryptocurrency profits, marking a significant change in the country's digital-asset tax framework.
+* Ethereum developers have selected a post-quantum security plan for the upcoming Izar upgrade.
 
 5. **Watch List**: 
-* US stock market movements and Fed decisions
-* Cryptocurrency price volatility and regulatory developments
-* Advancements in AI technology, particularly in post-quantum cryptography
-* Meta's response to the smart glasses ban in the Netherlands
-* Nvidia's progress in becoming a frontier AI model company
+* US inflation and interest rates
+* US-China trade relations and tariff agreements
+* Crypto market movements, especially Bitcoin and Ethereum
+* Nvidia's AI model company developments
+* Regulatory news on stablecoins and cryptocurrency taxation
+* Potential geopolitical tensions involving rare-earth exports and US chip restrictions
