@@ -1,25 +1,25 @@
 # Daily Briefing
 
-*Generated: 2026-12-25 04:35 UTC*
+*Generated: 2026-12-25 13:01 UTC*
 
-Here is a concise executive briefing based on the provided raw news and market data:
+1. **Market Overview**: The S&P 500 gained 0.7% to a five-week high, with all 11 sectors advancing, as the Dow Jones Industrial Average rose 0.9% and the Nasdaq Composite advanced 0.6%. Bitcoin neared $50,000, with a 4%-6% gain over 24 hours, while Ethereum, Solana, and other cryptocurrencies also posted gains. The crypto market rebounded, coinciding with broader risk-asset strength and optimism about quantum-resistant blockchain security.
 
-1. **Market Overview**: The S&P 500, Dow, and Nasdaq Composite indices have posted weekly gains, with the Dow closing above 50,000 for a second consecutive day. Bitcoin and other major cryptocurrencies have also advanced, with Bitcoin rising toward $50,000. The total crypto market capitalization has increased by about 2.2%. The US-China trade truce has been extended for another six months, reducing near-term tariff risk and supporting gains in technology and semiconductor shares.
+2. **Tech & AI**: Open-source AI backers are organizing for a fight in Washington, and there's a growing concern about future quantum threats to blockchain cryptography, with Ethereum developers selecting a post-quantum approach for the planned Izar upgrade. A backdoor was discovered in the anacron package, and a full 0-click AirDrop chain exploit was revealed due to a TLS bug. Additionally, a Dutch court ordered Meta to halt sales of smart glasses in the Netherlands.
 
-2. **Tech & AI**: Nvidia has led the market rebound, driven by renewed interest in artificial-intelligence infrastructure. Jensen Huang, Nvidia's CEO, has stated that the company will now be a frontier AI model company. Open-source AI backers are organizing for a Washington fight, and Ethereum developers have selected a post-quantum security plan for the Izar upgrade.
-
-3. **Gaming & Entertainment**: There is no significant gaming news in the provided data.
+3. **Gaming & Entertainment**: There's a new open-source pixel art game harness available, and Shellvetica, a pixel art game, has been released. However, there's limited notable gaming news in the provided data.
 
 4. **Key Insights**:
-* The US-China trade truce extension has reduced near-term tariff risk and supported gains in technology and semiconductor shares.
-* Nvidia's focus on AI infrastructure has driven its stock price higher, and the company is now positioning itself as a frontier AI model company.
-* The crypto market has seen significant price movements, with Bitcoin rising toward $50,000 and the total market capitalization increasing by about 2.2%.
-* Regulatory developments, such as the US Treasury's finalized state stablecoin oversight rules, will impact the crypto industry.
-* Post-quantum security is becoming a key focus area for blockchain and crypto companies, with Ethereum and Ripple accelerating their plans to improve resistance to quantum-computing threats.
+* The US and China extended their trade truce by six months, reducing near-term tariff risk and supporting gains in equities.
+* Sticky inflation keeps Fed tightening risk in focus, with November core PCE inflation rising 3.4% year over year.
+* Bitcoin and other cryptocurrencies are rebounding, with Bitcoin nearing $50,000 and Ethereum advancing post-quantum security plans.
+* Ukraine introduced a 23% tax on crypto profits, adding to the growing list of countries formalizing digital-asset taxation.
+* Hyperliquid generated approximately $748 million in revenue over the preceding 12 months, reportedly exceeding the combined revenue of Ethereum, Solana, and BNB Chain.
 
 5. **Watch List**: 
-* Federal Reserve minutes, which are expected to provide insight into divisions within the central bank and the outlook for 2027 policy.
-* Crypto market price movements, particularly Bitcoin and Ethereum, as they continue to advance.
-* Nvidia's stock price, as the company's focus on AI infrastructure drives its growth.
-* Regulatory developments in the crypto industry, including the implementation of the US Treasury's state stablecoin oversight rules.
-* Post-quantum security developments, as companies like Ethereum and Ripple accelerate their plans to improve resistance to quantum-computing threats.
+* US-China trade relations and potential tariff risks
+* Fed policy and interest rate decisions
+* Bitcoin and cryptocurrency price movements
+* Quantum-resistant blockchain security developments
+* Regulatory updates on digital-asset taxation and crypto mining restrictions
+* Hyperliquid and other blockchain networks' revenue and growth
+* Meta's smart glasses sales and regulatory challenges
