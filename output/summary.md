@@ -1,19 +1,23 @@
 # Daily Briefing
 
-*Generated: 2026-12-31 04:57 UTC*
+*Generated: 2026-12-31 13:52 UTC*
 
-Here is a concise executive briefing based on the provided raw news and market data:
+**Market Overview**: The global market is experiencing a downturn, with the Dow Jones Industrial Average falling by 1% and the S&P 500 and Nasdaq Composite declining by 0.8%. The hawkish Fed minutes have led to concerns about inflation and future tightening, causing uncertainty in the market. In the crypto market, Bitcoin has risen above $51,000, and the total crypto-market capitalization has increased by 5% over 24 hours.
 
-1. **Market Overview**: The Dow Jones Industrial Average fell nearly 1%, while the S&P 500 and Nasdaq Composite each declined about 0.8% as investors reassessed technology valuations and the outlook for interest rates. Bitcoin traded above $51,000, gaining about 6% over 24 hours, while Ether moved above $1,600. The crypto market rebounded, with short-position liquidations reportedly reaching roughly $306 million during the period.
+**Tech & AI**: There have been significant developments in the tech and AI space, including the release of Ladybird for Windows, the introduction of Picgrep, a tool for searching images, and the announcement of a 15-year power agreement between NRG Energy and a global cloud and artificial-intelligence hyperscaler. Additionally, there have been reports of security breaches affecting Google Gemini model code and concerns about the use of Anthropic models.
 
-2. **Tech & AI**: Investors questioned the durability and returns of major companies' artificial-intelligence infrastructure spending, contributing to broad technology-sector weakness. SpaceX shares fell 2.3% after reports that its engineers used Anthropic's AI models to train Grok. NRG Energy shares rose 2.6% after the company announced a 15-year power agreement with a global cloud and artificial-intelligence hyperscaler.
+**Gaming & Entertainment**: There is no notable gaming news in the provided data.
 
-3. **Gaming & Entertainment**: There is no notable gaming news in the provided data.
+**Key Insights**:
+* The Fed minutes have reinforced concerns about inflation and future tightening, leading to a downturn in the global market.
+* The crypto market is experiencing a rally, with Bitcoin rising above $51,000 and the total crypto-market capitalization increasing by 5% over 24 hours.
+* There have been significant developments in the tech and AI space, including new releases and announcements.
+* Regulatory news, such as the U.S. Treasury's final rule governing state-level stablecoin regulation, is having an impact on the crypto market.
+* Security breaches and concerns about AI models are causing uncertainty in the tech space.
 
-4. **Key Insights**:
-* The Federal Reserve's hawkish minutes pointed to further 2027 rate hikes, contributing to market volatility.
-* Bitcoin and Ether prices rebounded, with Bitcoin topping $51,000 and Ether moving above $1,600.
-* Regulatory attention on stablecoin issuance, custody, and market access is increasing, with New York expanding rules governing which stablecoins may be listed.
-* Security concerns in the crypto space continue, with Bittensor halting operations after a suspected exploit and Initia announcing a Layer 1 shutdown due to losses from exploits.
-
-5. **Watch List**: Items to monitor in the coming days include the impact of the Federal Reserve's rate hike decisions on the market, the continued development of post-quantum security plans for Ethereum, and the regulatory environment for stablecoins. Additionally, the situation with Bittensor and Initia should be closely watched, as well as the performance of major technology companies and their AI infrastructure spending.
+**Watch List**: Items to monitor in the coming days include:
+The impact of the Fed minutes on the global market
+The continued rally of the crypto market
+Developments in the tech and AI space, including new releases and announcements
+Regulatory news and its impact on the crypto market
+Security breaches and concerns about AI models
