@@ -1,23 +1,25 @@
 # Daily Briefing
 
-*Generated: 2026-12-31 13:52 UTC*
+*Generated: 2026-12-31 23:08 UTC*
 
-**Market Overview**: The global market is experiencing a downturn, with the Dow Jones Industrial Average falling by 1% and the S&P 500 and Nasdaq Composite declining by 0.8%. The hawkish Fed minutes have led to concerns about inflation and future tightening, causing uncertainty in the market. In the crypto market, Bitcoin has risen above $51,000, and the total crypto-market capitalization has increased by 5% over 24 hours.
+Here is your executive briefing for December 31, 2026:
 
-**Tech & AI**: There have been significant developments in the tech and AI space, including the release of Ladybird for Windows, the introduction of Picgrep, a tool for searching images, and the announcement of a 15-year power agreement between NRG Energy and a global cloud and artificial-intelligence hyperscaler. Additionally, there have been reports of security breaches affecting Google Gemini model code and concerns about the use of Anthropic models.
+1. **Market Overview**: Major US indexes (S&P 500, Dow, Nasdaq) extended their losing streak, with the S&P 500 falling about 1.4% due to rising oil prices, higher Treasury yields, and geopolitical tensions. Bitcoin rallied above $51,000, and the overall cryptocurrency market rose 3-5% in 24 hours. Ethereum's price increased by 1.33% in the last 24 hours.
 
-**Gaming & Entertainment**: There is no notable gaming news in the provided data.
+2. **Tech & AI**: Notable developments include the release of River-1-Base, a 2.66T-parameter open-weight model, and the announcement of Grok 5. Additionally, there have been advancements in AI audits of scientific papers, raising questions about honest errors versus fraud. ChatGPT Desktop has introduced a feature to upload local code with training and analytics off.
 
-**Key Insights**:
-* The Fed minutes have reinforced concerns about inflation and future tightening, leading to a downturn in the global market.
-* The crypto market is experiencing a rally, with Bitcoin rising above $51,000 and the total crypto-market capitalization increasing by 5% over 24 hours.
-* There have been significant developments in the tech and AI space, including new releases and announcements.
-* Regulatory news, such as the U.S. Treasury's final rule governing state-level stablecoin regulation, is having an impact on the crypto market.
-* Security breaches and concerns about AI models are causing uncertainty in the tech space.
+3. **Gaming & Entertainment**: There is no significant gaming news to report at this time.
 
-**Watch List**: Items to monitor in the coming days include:
-The impact of the Fed minutes on the global market
-The continued rally of the crypto market
-Developments in the tech and AI space, including new releases and announcements
-Regulatory news and its impact on the crypto market
-Security breaches and concerns about AI models
+4. **Key Insights**:
+* The US has enacted its first law banning prediction market contracts tied to war and terrorism.
+* Bitcoin's quantum-security upgrade is moving closer to consensus, with developers revising the proposed Waystone upgrade.
+* Bittensor reportedly lost about 230,000 TAO in a security incident, valued at roughly $39 million.
+* Zcash and Dash are leading privacy-coin gains, with Zcash trading near $1,000 and Dash surging over 20%.
+* Aave has burned aEthWETH to address exploit-related bad debt.
+
+5. **Watch List**: 
+* Bitcoin's price movements and the progress of its quantum-security upgrade.
+* The impact of rising oil prices and higher Treasury yields on the stock market.
+* Developments in the Bittensor security incident and the potential consequences for the cryptocurrency market.
+* The performance of privacy coins like Zcash and Dash.
+* The implementation of post-quantum security upgrades in various blockchain projects, such as BNB Chain.
